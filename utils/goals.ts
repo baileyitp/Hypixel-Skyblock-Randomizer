@@ -22,6 +22,8 @@ export interface TemplateGoal {
     imageURL?: string;
     multiplicity: number;
     xp: Record<string, number>;
+    /** Guide difficulty tier: 1=Starter..7=Master. Lower is easier. */
+    difficulty?: number;
 }
 
 export interface Goal extends TemplateGoal {}
