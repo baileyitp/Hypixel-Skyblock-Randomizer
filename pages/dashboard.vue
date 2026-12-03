@@ -6,7 +6,8 @@
         :class="{ transitioning: nextBackground != null }"
         @transitionend="endBackgroundTransition"
     >
-        <div class="main">
+            <div class="main">
+            <StoragePersistenceWarning class="persistence-warning" />
             <div class="goal-area">
                 <template v-if="!isFinished">
                     <div class="current-goal-title">Current Goal:</div>
@@ -515,4 +516,9 @@ const nextBackgroundCSS = computed(() => undefined);
         background-color: rgb(43, 49, 43);
     }
 }
+.persistence-warning {
+    margin-bottom: 0.75rem;
+    max-width: 40rem;
+}
+
 </style>

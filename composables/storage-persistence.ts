@@ -22,20 +22,42 @@ export function useStoragePersistence(): StoragePersistenceWrapper {
     }
 
     const isPersistent = ref(true);
-    navigator.storage.persisted().then((result) => {
+
+    async function request() {
+        if (!navigator.storage?.persist) return true;
+        const result = await navigator.storage.persist();
+        isPersistent.value = result;
+        console.log("persistence request returned", result);
+        return result;
+    }
+
+    navigator.storage.persisted().then(async (result) => {
         console.log("initial persistence query returned", result);
         isPersistent.value = result;
+        if (!result) {
+            // Best-effort auto-request (may be granted in high-engagement contexts).
+            try {
+                await request();
+            } catch {
+                // ignore
+            }
+        }
     });
 
-    _cache = {
-        isPersistent,
-        async request() {
-            return navigator.storage.persist().then((result) => {
-                isPersistent.value = result;
-                console.log("persistence request returned", result);
-                return result;
-            });
-        },
-    };
+    // Retry on first user gesture if still not persistent.
+    if (typeof window !== "undefined") {
+        const onGesture = async () => {
+            if (isPersistent.value) return;
+            await request();
+            if (isPersistent.value) {
+                window.removeEventListener("pointerdown", onGesture, true);
+                window.removeEventListener("keydown", onGesture, true);
+            }
+        };
+        window.addEventListener("pointerdown", onGesture, true);
+        window.addEventListener("keydown", onGesture, true);
+    }
+
+    _cache = { isPersistent, request };
     return _cache;
 }
