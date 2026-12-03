@@ -15,7 +15,9 @@ export const useProfilesStore = defineStore("profiles", () => {
     watch(
         allProfiles,
         () => {
-            localStorage.setItem("allProfiles", JSON.stringify(allProfiles.value));
+            const serialized = JSON.stringify(allProfiles.value);
+            localStorage.setItem("allProfiles", serialized);
+            void cloudSavePut("allProfiles", serialized);
         },
         { deep: true },
     );
@@ -23,8 +25,10 @@ export const useProfilesStore = defineStore("profiles", () => {
     watch(current, () => {
         if (current.value) {
             localStorage.setItem("currentProfile", current.value);
+            void cloudSavePut("currentProfile", current.value);
         } else {
             localStorage.removeItem("currentProfile");
+            void cloudSaveDelete("currentProfile");
         }
     });
 
@@ -35,8 +39,10 @@ export const useProfilesStore = defineStore("profiles", () => {
 
     async function importProfile(data: ProfileImportData) {
         localStorage.setItem(`profile:${data.name}`, data.profileData);
+        void cloudSavePut(`profile:${data.name}`, data.profileData);
         if (data.templateData) {
             localStorage.setItem(`profileTemplate:${data.name}`, data.templateData);
+            void cloudSavePut(`profileTemplate:${data.name}`, data.templateData);
         }
 
         allProfiles.value.push({
@@ -74,12 +80,12 @@ export const useProfilesStore = defineStore("profiles", () => {
 
         const serialized = serializeSaveData(data);
         localStorage.setItem(`profile:${options.name}`, serialized);
+        void cloudSavePut(`profile:${options.name}`, serialized);
 
         if (options.customTemplate) {
-            localStorage.setItem(
-                `profileTemplate:${options.name}`,
-                JSON.stringify(options.customTemplate),
-            );
+            const templateSerialized = JSON.stringify(options.customTemplate);
+            localStorage.setItem(`profileTemplate:${options.name}`, templateSerialized);
+            void cloudSavePut(`profileTemplate:${options.name}`, templateSerialized);
         }
 
         await navigateTo("/dashboard");
@@ -97,6 +103,8 @@ export const useProfilesStore = defineStore("profiles", () => {
         // localStorage is idempotent, so we can always delete the template even if it does not exist
         localStorage.removeItem(`profile:${name}`);
         localStorage.removeItem(`profileTemplate:${name}`);
+        void cloudSaveDelete(`profile:${name}`);
+        void cloudSaveDelete(`profileTemplate:${name}`);
         logStore.deleteEntriesForProfile(name);
 
         // remove the profile from the profiles list

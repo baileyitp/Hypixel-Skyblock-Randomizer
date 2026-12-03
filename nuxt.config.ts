@@ -24,7 +24,7 @@ export default defineNuxtConfig({
         },
     },
     app: {
-        baseURL: "/Hypixel-Skyblock-Randomizer/",
+        baseURL: process.env.NUXT_APP_BASE_URL || "/Hypixel-Skyblock-Randomizer/",
         head: {
             link: [
                 { rel: "preconnect", href: "https://fonts.googleapis.com" },

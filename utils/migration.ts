@@ -54,6 +54,7 @@ export async function applyMigration(
         migration.fixer(migration.to, saveData);
         saveData.templateName = "custom";
         localStorage.setItem(`profileTemplate:${profiles.current}`, JSON.stringify(migration.to));
+        void cloudSavePut(`profileTemplate:${profiles.current}`, JSON.stringify(migration.to));
     }
 
     // patch the store

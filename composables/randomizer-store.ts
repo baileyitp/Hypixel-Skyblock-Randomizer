@@ -110,7 +110,9 @@ export const useRandomizerStore = defineStore("randomizer", () => {
             console.time("save");
 
             const saveData = serializeSaveData(generateSaveData());
-            localStorage.setItem(`profile:${profiles.current}`, saveData);
+            const storageKey = `profile:${profiles.current}`;
+            localStorage.setItem(storageKey, saveData);
+            void cloudSavePut(storageKey, saveData);
 
             console.timeEnd("save");
         },
