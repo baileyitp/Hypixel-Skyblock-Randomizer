@@ -63,6 +63,15 @@ export const useRandomizerStore = defineStore("randomizer", () => {
                     throw new Error(`Could not find template ${currentTemplateName.value}`);
                 }
             }
+
+            // Ensure completion has entries for all goals in the loaded template.
+            if (templateData.value) {
+                for (const goal of templateData.value.goals) {
+                    if (!(goal.id in completion.value)) {
+                        completion.value[goal.id] = 0;
+                    }
+                }
+            }
         },
         { immediate: true },
     );
@@ -269,8 +278,7 @@ export const useRandomizerStore = defineStore("randomizer", () => {
         const weightedGoals: string[] = [];
         for (const goal of candidates) {
             const remainingMultiplicity =
-                goal.multiplicity -
-                (completion.value[goal.id] ?? throwError(new Error("Could not find goal")));
+                goal.multiplicity - (completion.value[goal.id] ?? 0);
             for (let i = 0; i < remainingMultiplicity; i++) {
                 weightedGoals.push(goal.id);
             }
