@@ -10,7 +10,11 @@
         <AppButton @click="requestPersistence" icon="priority_high" :disabled="persistenceRejected"
             >Request storage persistence</AppButton
         >
-        <div v-if="persistenceRejected">Request was rejected. Try again later.</div>
+        <div v-if="persistenceRejected">
+            Request was rejected by the browser. This is controlled by browser heuristics (not the
+            app). Try installing/adding the site to your home screen, using it regularly, or export
+            your profile from Settings as a backup.
+        </div>
     </Panel>
 </template>
 
