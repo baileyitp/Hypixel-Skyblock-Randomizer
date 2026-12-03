@@ -216,33 +216,58 @@ export const useRandomizerStore = defineStore("randomizer", () => {
         return getEligibilityStatus(goal) == GoalEligibilityStatus.ELIGIBLE;
     }
 
+    function getEffectiveDifficulty(goal: Goal): number {
+        // Mage/Barbarian dynamic rule: first faction started becomes tier 4 in order, other tier 7.
+        if (goal.id.startsWith("mage_") || goal.id.startsWith("barbarian_")) {
+            const mageStarted = templateData.value?.goals.some(
+                (g) => g.id.startsWith("mage_") && (completion.value[g.id] ?? 0) > 0,
+            );
+            const barbStarted = templateData.value?.goals.some(
+                (g) => g.id.startsWith("barbarian_") && (completion.value[g.id] ?? 0) > 0,
+            );
+            const isMage = goal.id.startsWith("mage_");
+            if (mageStarted && !barbStarted) return isMage ? 4 : 7;
+            if (barbStarted && !mageStarted) return isMage ? 7 : 4;
+            if (mageStarted && barbStarted) return isMage ? 4 : 7; // shouldn't happen, but stable
+            return 4; // neither started: both first goals available at tier 4
+        }
+        return goal.difficulty ?? 99;
+    }
+
     function rollGoal(cancelledGoals: Set<string>) {
         if (!templateData.value) {
             throw new Error("Cannot roll goal without template");
         }
 
         let eligibleGoals = new Set<Goal>();
-        // use templateData goals directly to iterate easier
         for (const goal of templateData.value.goals) {
             if (isEligible(goal)) {
                 eligibleGoals.add(goal);
             }
         }
 
-        // To prevent all the eligible goals being excluded,
-        // only disqualify the cancelled goals if they can't exclude all the goals
-        // This check is not quite correct, but it's good enough
-        // (it can only produce false positives, no false negatives)
-        // and some funky stuff would need to happen for it to fail in the first place
         const applyCancels = cancelledGoals.size < eligibleGoals.size;
 
-        const weightedGoals: string[] = [];
+        // Strict easiest: only roll from lowest effective difficulty tier among eligible.
+        let candidates: Goal[] = [];
         for (const goal of eligibleGoals) {
-            if (applyCancels && cancelledGoals.has(goal.id)) {
-                // Prevent recently cancelled goals from reappearing
-                continue;
-            }
+            if (applyCancels && cancelledGoals.has(goal.id)) continue;
+            candidates.push(goal);
+        }
+        if (candidates.length == 0) {
+            // if cancels excluded everything, allow cancelled
+            candidates = [...eligibleGoals];
+        }
+        if (candidates.length == 0) {
+            alert("There are no eligible goals. Please report this");
+            return;
+        }
 
+        const minDiff = Math.min(...candidates.map(getEffectiveDifficulty));
+        candidates = candidates.filter((g) => getEffectiveDifficulty(g) === minDiff);
+
+        const weightedGoals: string[] = [];
+        for (const goal of candidates) {
             const remainingMultiplicity =
                 goal.multiplicity -
                 (completion.value[goal.id] ?? throwError(new Error("Could not find goal")));
