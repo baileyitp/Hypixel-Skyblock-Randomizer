@@ -107,10 +107,8 @@
       "collection_coal_4",
       "collection_coal_5",
       "collection_coal_9",
-      "collection_coal_10",
       "collection_cobblestone_4",
       "collection_cobblestone_7",
-      "collection_cobblestone_10",
       "collection_diamond_3",
       "collection_diamond_6",
       "collection_diamond_8",
@@ -152,10 +150,8 @@
       "collection_iron_ingot_5",
       "collection_iron_ingot_7",
       "collection_iron_ingot_9",
-      "collection_iron_ingot_12",
       "collection_lapis_lazuli_3",
       "collection_lapis_lazuli_6",
-      "collection_lapis_lazuli_10",
       "collection_mithril_3",
       "collection_mithril_7",
       "collection_mithril_9",
@@ -3327,23 +3323,6 @@
       "difficulty": 4
     },
     {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "collection_coal_9"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 4
-      },
-      "id": "collection_coal_10",
-      "name": "Coal Collection X",
-      "difficulty": 5
-    },
-    {
       "prerequisites": {},
       "imageURL": "",
       "multiplicity": 1,
@@ -3370,23 +3349,6 @@
       "id": "collection_cobblestone_7",
       "name": "Cobblestone Collection VII",
       "difficulty": 2
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "collection_cobblestone_7"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 4
-      },
-      "id": "collection_cobblestone_10",
-      "name": "Cobblestone Collection X",
-      "difficulty": 3
     },
     {
       "prerequisites": {},
@@ -4020,23 +3982,6 @@
       "difficulty": 4
     },
     {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "collection_iron_ingot_9"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 4
-      },
-      "id": "collection_iron_ingot_12",
-      "name": "Iron Ingot Collection XII",
-      "difficulty": 5
-    },
-    {
       "prerequisites": {},
       "imageURL": "",
       "multiplicity": 1,
@@ -4063,23 +4008,6 @@
       "id": "collection_lapis_lazuli_6",
       "name": "Lapis Lazuli Collection VI",
       "difficulty": 3
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "collection_lapis_lazuli_6"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 4
-      },
-      "id": "collection_lapis_lazuli_10",
-      "name": "Lapis Lazuli Collection X",
-      "difficulty": 4
     },
     {
       "prerequisites": {},
@@ -12018,7 +11946,7 @@
             "goal": "minion_cobblestone_9"
           },
           {
-            "goal": "collection_cobblestone_10"
+            "goal": "collection_cobblestone_7"
           }
         ]
       },
@@ -12859,7 +12787,7 @@
             "goal": "minion_iron_11"
           },
           {
-            "goal": "collection_iron_ingot_12"
+            "goal": "collection_iron_ingot_9"
           }
         ]
       },
@@ -25098,746 +25026,6 @@
       "difficulty": 2
     },
     {
-      "id": "pet_bee",
-      "name": "Obtain Bee Pet",
-      "difficulty": 1,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_grandma_wolf",
-      "name": "Obtain Grandma Wolf Pet",
-      "difficulty": 1,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_chicken",
-      "name": "Obtain Chicken Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_elephant",
-      "name": "Obtain Elephant Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_enderman",
-      "name": "Obtain Enderman Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_jerry",
-      "name": "Obtain Jerry Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_pig",
-      "name": "Obtain Pig Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_rabbit",
-      "name": "Obtain Rabbit Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_rock",
-      "name": "Obtain Rock Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_silverfish",
-      "name": "Obtain Silverfish Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_tiger",
-      "name": "Obtain Tiger Pet",
-      "difficulty": 2,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_armadillo",
-      "name": "Obtain Armadillo Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_blue_whale",
-      "name": "Obtain Blue Whale Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_dolphin",
-      "name": "Obtain Dolphin Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_giraffe",
-      "name": "Obtain Giraffe Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_griffin",
-      "name": "Obtain Griffin Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_hound",
-      "name": "Obtain Hound Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_lion",
-      "name": "Obtain Lion Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_monkey",
-      "name": "Obtain Monkey Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_ocelot",
-      "name": "Obtain Ocelot Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_reindeer",
-      "name": "Obtain Reindeer Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_rift_ferret",
-      "name": "Obtain Rift Ferret Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_wolf",
-      "name": "Obtain Wolf Pet",
-      "difficulty": 3,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_ammonite",
-      "name": "Obtain Ammonite Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_bal",
-      "name": "Obtain Bal Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_endermite",
-      "name": "Obtain Endermite Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_flying_fish",
-      "name": "Obtain Flying Fish Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_glacite_golem",
-      "name": "Obtain Glacite Golem Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_golem",
-      "name": "Obtain Golem Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_guardian",
-      "name": "Obtain Guardian Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_horse",
-      "name": "Obtain Horse Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_mithril_golem",
-      "name": "Obtain Mithril Golem Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_mole",
-      "name": "Obtain Mole Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_sheep",
-      "name": "Obtain Sheep Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_skeleton",
-      "name": "Obtain Skeleton Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_spider",
-      "name": "Obtain Spider Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_spirit",
-      "name": "Obtain Spirit Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_squid",
-      "name": "Obtain Squid Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_wither_skeleton",
-      "name": "Obtain Wither Skeleton Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_zombie",
-      "name": "Obtain Zombie Pet",
-      "difficulty": 4,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_baby_yeti",
-      "name": "Obtain Baby Yeti Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_bat",
-      "name": "Obtain Bat Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_black_cat",
-      "name": "Obtain Black Cat Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_ghoul",
-      "name": "Obtain Ghoul Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_magma_cube",
-      "name": "Obtain Magma Cube Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_mooshroom_cow",
-      "name": "Obtain Mooshroom Cow Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_megalodon",
-      "name": "Obtain Megalodon Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_owl",
-      "name": "Obtain Owl Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_pigman",
-      "name": "Obtain Pigman Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_rat",
-      "name": "Obtain Rat Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_slug",
-      "name": "Obtain Slug Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_snail",
-      "name": "Obtain Snail Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_tarantula",
-      "name": "Obtain Tarantula Pet",
-      "difficulty": 5,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_ankylosaurus",
-      "name": "Obtain Ankylosaurus Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_blaze",
-      "name": "Obtain Blaze Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_eerie",
-      "name": "Obtain Eerie Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_goblin",
-      "name": "Obtain Goblin Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_jellyfish",
-      "name": "Obtain Jellyfish Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_kuudra",
-      "name": "Obtain Kuudra Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_mammoth",
-      "name": "Obtain Mammoth Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_parrot",
-      "name": "Obtain Parrot Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_skeleton_horse",
-      "name": "Obtain Skeleton Horse Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_snowman",
-      "name": "Obtain Snowman Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_spinosaurus",
-      "name": "Obtain Spinosaurus Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_t_rex",
-      "name": "Obtain T-Rex Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_turtle",
-      "name": "Obtain Turtle Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_droplet_wisp",
-      "name": "Obtain Droplet Wisp Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_frost_wisp",
-      "name": "Obtain Frost Wisp Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_glacial_wisp",
-      "name": "Obtain Glacial Wisp Pet",
-      "difficulty": 6,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_ender_dragon",
-      "name": "Obtain Ender Dragon Pet",
-      "difficulty": 7,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_golden_dragon",
-      "name": "Obtain Golden Dragon Pet",
-      "difficulty": 7,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_phoenix",
-      "name": "Obtain Phoenix Pet",
-      "difficulty": 7,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_scatha",
-      "name": "Obtain Scatha Pet",
-      "difficulty": 7,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
-      "id": "pet_subzero_wisp",
-      "name": "Obtain Subzero Wisp Pet",
-      "difficulty": 7,
-      "xp": {
-        "skyblock": 3
-      },
-      "multiplicity": 1,
-      "prerequisites": {}
-    },
-    {
       "id": "accessory_farming_talisman",
       "name": "Obtain Farming Talisman",
       "difficulty": 1,
@@ -27740,6 +26928,2796 @@
     {
       "id": "accessory_relic_of_power",
       "name": "Obtain Relic of Power",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bee_common",
+      "name": "Obtain Bee Pet (Common)",
+      "difficulty": 1,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bee_uncommon",
+      "name": "Obtain Bee Pet (Uncommon)",
+      "difficulty": 1,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bee_rare",
+      "name": "Obtain Bee Pet (Rare)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bee_epic",
+      "name": "Obtain Bee Pet (Epic)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bee_legendary",
+      "name": "Obtain Bee Pet (Legendary)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bee_mythic",
+      "name": "Obtain Bee Pet (Mythic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_grandma_wolf_common",
+      "name": "Obtain Grandma Wolf Pet (Common)",
+      "difficulty": 1,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_grandma_wolf_uncommon",
+      "name": "Obtain Grandma Wolf Pet (Uncommon)",
+      "difficulty": 1,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_grandma_wolf_rare",
+      "name": "Obtain Grandma Wolf Pet (Rare)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_grandma_wolf_epic",
+      "name": "Obtain Grandma Wolf Pet (Epic)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_grandma_wolf_legendary",
+      "name": "Obtain Grandma Wolf Pet (Legendary)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_chicken_common",
+      "name": "Obtain Chicken Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_chicken_uncommon",
+      "name": "Obtain Chicken Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_chicken_rare",
+      "name": "Obtain Chicken Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_chicken_epic",
+      "name": "Obtain Chicken Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_chicken_legendary",
+      "name": "Obtain Chicken Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_elephant_common",
+      "name": "Obtain Elephant Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_elephant_uncommon",
+      "name": "Obtain Elephant Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_elephant_rare",
+      "name": "Obtain Elephant Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_elephant_epic",
+      "name": "Obtain Elephant Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_elephant_legendary",
+      "name": "Obtain Elephant Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_elephant_mythic",
+      "name": "Obtain Elephant Pet (Mythic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_enderman_common",
+      "name": "Obtain Enderman Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_enderman_uncommon",
+      "name": "Obtain Enderman Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_enderman_rare",
+      "name": "Obtain Enderman Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_enderman_epic",
+      "name": "Obtain Enderman Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_enderman_legendary",
+      "name": "Obtain Enderman Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_enderman_mythic",
+      "name": "Obtain Enderman Pet (Mythic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jerry_common",
+      "name": "Obtain Jerry Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jerry_uncommon",
+      "name": "Obtain Jerry Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jerry_rare",
+      "name": "Obtain Jerry Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jerry_epic",
+      "name": "Obtain Jerry Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jerry_legendary",
+      "name": "Obtain Jerry Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jerry_mythic",
+      "name": "Obtain Jerry Pet (Mythic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pig_common",
+      "name": "Obtain Pig Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pig_uncommon",
+      "name": "Obtain Pig Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pig_rare",
+      "name": "Obtain Pig Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pig_epic",
+      "name": "Obtain Pig Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pig_legendary",
+      "name": "Obtain Pig Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rabbit_common",
+      "name": "Obtain Rabbit Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rabbit_uncommon",
+      "name": "Obtain Rabbit Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rabbit_rare",
+      "name": "Obtain Rabbit Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rabbit_epic",
+      "name": "Obtain Rabbit Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rabbit_legendary",
+      "name": "Obtain Rabbit Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rabbit_mythic",
+      "name": "Obtain Rabbit Pet (Mythic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rock_common",
+      "name": "Obtain Rock Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rock_uncommon",
+      "name": "Obtain Rock Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rock_rare",
+      "name": "Obtain Rock Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rock_epic",
+      "name": "Obtain Rock Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rock_legendary",
+      "name": "Obtain Rock Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_silverfish_common",
+      "name": "Obtain Silverfish Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_silverfish_uncommon",
+      "name": "Obtain Silverfish Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_silverfish_rare",
+      "name": "Obtain Silverfish Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_silverfish_epic",
+      "name": "Obtain Silverfish Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_silverfish_legendary",
+      "name": "Obtain Silverfish Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tiger_common",
+      "name": "Obtain Tiger Pet (Common)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tiger_uncommon",
+      "name": "Obtain Tiger Pet (Uncommon)",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tiger_rare",
+      "name": "Obtain Tiger Pet (Rare)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tiger_epic",
+      "name": "Obtain Tiger Pet (Epic)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tiger_legendary",
+      "name": "Obtain Tiger Pet (Legendary)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_armadillo_common",
+      "name": "Obtain Armadillo Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_armadillo_uncommon",
+      "name": "Obtain Armadillo Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_armadillo_rare",
+      "name": "Obtain Armadillo Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_armadillo_epic",
+      "name": "Obtain Armadillo Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_armadillo_legendary",
+      "name": "Obtain Armadillo Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_armadillo_mythic",
+      "name": "Obtain Armadillo Pet (Mythic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blue_whale_common",
+      "name": "Obtain Blue Whale Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blue_whale_uncommon",
+      "name": "Obtain Blue Whale Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blue_whale_rare",
+      "name": "Obtain Blue Whale Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blue_whale_epic",
+      "name": "Obtain Blue Whale Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blue_whale_legendary",
+      "name": "Obtain Blue Whale Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_dolphin_common",
+      "name": "Obtain Dolphin Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_dolphin_uncommon",
+      "name": "Obtain Dolphin Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_dolphin_rare",
+      "name": "Obtain Dolphin Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_dolphin_epic",
+      "name": "Obtain Dolphin Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_dolphin_legendary",
+      "name": "Obtain Dolphin Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_giraffe_common",
+      "name": "Obtain Giraffe Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_giraffe_uncommon",
+      "name": "Obtain Giraffe Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_giraffe_rare",
+      "name": "Obtain Giraffe Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_giraffe_epic",
+      "name": "Obtain Giraffe Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_giraffe_legendary",
+      "name": "Obtain Giraffe Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_griffin_common",
+      "name": "Obtain Griffin Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_griffin_uncommon",
+      "name": "Obtain Griffin Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_griffin_rare",
+      "name": "Obtain Griffin Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_griffin_epic",
+      "name": "Obtain Griffin Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_griffin_legendary",
+      "name": "Obtain Griffin Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_griffin_mythic",
+      "name": "Obtain Griffin Pet (Mythic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_hound_epic",
+      "name": "Obtain Hound Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_hound_legendary",
+      "name": "Obtain Hound Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_lion_common",
+      "name": "Obtain Lion Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_lion_uncommon",
+      "name": "Obtain Lion Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_lion_rare",
+      "name": "Obtain Lion Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_lion_epic",
+      "name": "Obtain Lion Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_lion_legendary",
+      "name": "Obtain Lion Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_monkey_common",
+      "name": "Obtain Monkey Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_monkey_uncommon",
+      "name": "Obtain Monkey Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_monkey_rare",
+      "name": "Obtain Monkey Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_monkey_epic",
+      "name": "Obtain Monkey Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_monkey_legendary",
+      "name": "Obtain Monkey Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ocelot_common",
+      "name": "Obtain Ocelot Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ocelot_uncommon",
+      "name": "Obtain Ocelot Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ocelot_rare",
+      "name": "Obtain Ocelot Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ocelot_epic",
+      "name": "Obtain Ocelot Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ocelot_legendary",
+      "name": "Obtain Ocelot Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_reindeer_legendary",
+      "name": "Obtain Reindeer Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rift_ferret_epic",
+      "name": "Obtain Rift Ferret Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rift_ferret_legendary",
+      "name": "Obtain Rift Ferret Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wolf_common",
+      "name": "Obtain Wolf Pet (Common)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wolf_uncommon",
+      "name": "Obtain Wolf Pet (Uncommon)",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wolf_rare",
+      "name": "Obtain Wolf Pet (Rare)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wolf_epic",
+      "name": "Obtain Wolf Pet (Epic)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wolf_legendary",
+      "name": "Obtain Wolf Pet (Legendary)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ammonite_legendary",
+      "name": "Obtain Ammonite Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bal_epic",
+      "name": "Obtain Bal Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bal_legendary",
+      "name": "Obtain Bal Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_endermite_common",
+      "name": "Obtain Endermite Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_endermite_uncommon",
+      "name": "Obtain Endermite Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_endermite_rare",
+      "name": "Obtain Endermite Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_endermite_epic",
+      "name": "Obtain Endermite Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_endermite_legendary",
+      "name": "Obtain Endermite Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_endermite_mythic",
+      "name": "Obtain Endermite Pet (Mythic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_flying_fish_rare",
+      "name": "Obtain Flying Fish Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_flying_fish_epic",
+      "name": "Obtain Flying Fish Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_flying_fish_legendary",
+      "name": "Obtain Flying Fish Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_flying_fish_mythic",
+      "name": "Obtain Flying Fish Pet (Mythic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacite_golem_common",
+      "name": "Obtain Glacite Golem Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacite_golem_uncommon",
+      "name": "Obtain Glacite Golem Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacite_golem_rare",
+      "name": "Obtain Glacite Golem Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacite_golem_epic",
+      "name": "Obtain Glacite Golem Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacite_golem_legendary",
+      "name": "Obtain Glacite Golem Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_golem_epic",
+      "name": "Obtain Golem Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_golem_legendary",
+      "name": "Obtain Golem Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_guardian_common",
+      "name": "Obtain Guardian Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_guardian_uncommon",
+      "name": "Obtain Guardian Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_guardian_rare",
+      "name": "Obtain Guardian Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_guardian_epic",
+      "name": "Obtain Guardian Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_guardian_legendary",
+      "name": "Obtain Guardian Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_guardian_mythic",
+      "name": "Obtain Guardian Pet (Mythic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_horse_common",
+      "name": "Obtain Horse Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_horse_uncommon",
+      "name": "Obtain Horse Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_horse_rare",
+      "name": "Obtain Horse Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_horse_epic",
+      "name": "Obtain Horse Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_horse_legendary",
+      "name": "Obtain Horse Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mithril_golem_common",
+      "name": "Obtain Mithril Golem Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mithril_golem_uncommon",
+      "name": "Obtain Mithril Golem Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mithril_golem_rare",
+      "name": "Obtain Mithril Golem Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mithril_golem_epic",
+      "name": "Obtain Mithril Golem Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mithril_golem_legendary",
+      "name": "Obtain Mithril Golem Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mithril_golem_mythic",
+      "name": "Obtain Mithril Golem Pet (Mythic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mole_legendary",
+      "name": "Obtain Mole Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_sheep_common",
+      "name": "Obtain Sheep Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_sheep_uncommon",
+      "name": "Obtain Sheep Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_sheep_rare",
+      "name": "Obtain Sheep Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_sheep_epic",
+      "name": "Obtain Sheep Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_sheep_legendary",
+      "name": "Obtain Sheep Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_skeleton_common",
+      "name": "Obtain Skeleton Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_skeleton_uncommon",
+      "name": "Obtain Skeleton Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_skeleton_rare",
+      "name": "Obtain Skeleton Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_skeleton_epic",
+      "name": "Obtain Skeleton Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_skeleton_legendary",
+      "name": "Obtain Skeleton Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spider_common",
+      "name": "Obtain Spider Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spider_uncommon",
+      "name": "Obtain Spider Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spider_rare",
+      "name": "Obtain Spider Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spider_epic",
+      "name": "Obtain Spider Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spider_legendary",
+      "name": "Obtain Spider Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spider_mythic",
+      "name": "Obtain Spider Pet (Mythic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spirit_epic",
+      "name": "Obtain Spirit Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spirit_legendary",
+      "name": "Obtain Spirit Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_squid_common",
+      "name": "Obtain Squid Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_squid_uncommon",
+      "name": "Obtain Squid Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_squid_rare",
+      "name": "Obtain Squid Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_squid_epic",
+      "name": "Obtain Squid Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_squid_legendary",
+      "name": "Obtain Squid Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wither_skeleton_common",
+      "name": "Obtain Wither Skeleton Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wither_skeleton_uncommon",
+      "name": "Obtain Wither Skeleton Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wither_skeleton_rare",
+      "name": "Obtain Wither Skeleton Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wither_skeleton_epic",
+      "name": "Obtain Wither Skeleton Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_wither_skeleton_legendary",
+      "name": "Obtain Wither Skeleton Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_zombie_common",
+      "name": "Obtain Zombie Pet (Common)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_zombie_uncommon",
+      "name": "Obtain Zombie Pet (Uncommon)",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_zombie_rare",
+      "name": "Obtain Zombie Pet (Rare)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_zombie_epic",
+      "name": "Obtain Zombie Pet (Epic)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_zombie_legendary",
+      "name": "Obtain Zombie Pet (Legendary)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_baby_yeti_common",
+      "name": "Obtain Baby Yeti Pet (Common)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_baby_yeti_uncommon",
+      "name": "Obtain Baby Yeti Pet (Uncommon)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_baby_yeti_rare",
+      "name": "Obtain Baby Yeti Pet (Rare)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_baby_yeti_epic",
+      "name": "Obtain Baby Yeti Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_baby_yeti_legendary",
+      "name": "Obtain Baby Yeti Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_baby_yeti_mythic",
+      "name": "Obtain Baby Yeti Pet (Mythic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bat_common",
+      "name": "Obtain Bat Pet (Common)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bat_uncommon",
+      "name": "Obtain Bat Pet (Uncommon)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bat_rare",
+      "name": "Obtain Bat Pet (Rare)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bat_epic",
+      "name": "Obtain Bat Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bat_legendary",
+      "name": "Obtain Bat Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_bat_mythic",
+      "name": "Obtain Bat Pet (Mythic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_black_cat_legendary",
+      "name": "Obtain Black Cat Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_black_cat_mythic",
+      "name": "Obtain Black Cat Pet (Mythic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ghoul_epic",
+      "name": "Obtain Ghoul Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ghoul_legendary",
+      "name": "Obtain Ghoul Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_magma_cube_common",
+      "name": "Obtain Magma Cube Pet (Common)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_magma_cube_uncommon",
+      "name": "Obtain Magma Cube Pet (Uncommon)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_magma_cube_rare",
+      "name": "Obtain Magma Cube Pet (Rare)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_magma_cube_epic",
+      "name": "Obtain Magma Cube Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_magma_cube_legendary",
+      "name": "Obtain Magma Cube Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mooshroom_cow_common",
+      "name": "Obtain Mooshroom Cow Pet (Common)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mooshroom_cow_uncommon",
+      "name": "Obtain Mooshroom Cow Pet (Uncommon)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mooshroom_cow_rare",
+      "name": "Obtain Mooshroom Cow Pet (Rare)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mooshroom_cow_epic",
+      "name": "Obtain Mooshroom Cow Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mooshroom_cow_legendary",
+      "name": "Obtain Mooshroom Cow Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_megalodon_epic",
+      "name": "Obtain Megalodon Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_megalodon_legendary",
+      "name": "Obtain Megalodon Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_owl_legendary",
+      "name": "Obtain Owl Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pigman_common",
+      "name": "Obtain Pigman Pet (Common)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pigman_uncommon",
+      "name": "Obtain Pigman Pet (Uncommon)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pigman_rare",
+      "name": "Obtain Pigman Pet (Rare)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pigman_epic",
+      "name": "Obtain Pigman Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_pigman_legendary",
+      "name": "Obtain Pigman Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rat_legendary",
+      "name": "Obtain Rat Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_rat_mythic",
+      "name": "Obtain Rat Pet (Mythic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_slug_epic",
+      "name": "Obtain Slug Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_slug_legendary",
+      "name": "Obtain Slug Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_snail_common",
+      "name": "Obtain Snail Pet (Common)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_snail_uncommon",
+      "name": "Obtain Snail Pet (Uncommon)",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_snail_rare",
+      "name": "Obtain Snail Pet (Rare)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_snail_epic",
+      "name": "Obtain Snail Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_snail_legendary",
+      "name": "Obtain Snail Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tarantula_epic",
+      "name": "Obtain Tarantula Pet (Epic)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tarantula_legendary",
+      "name": "Obtain Tarantula Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_tarantula_mythic",
+      "name": "Obtain Tarantula Pet (Mythic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ankylosaurus_legendary",
+      "name": "Obtain Ankylosaurus Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blaze_common",
+      "name": "Obtain Blaze Pet (Common)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blaze_uncommon",
+      "name": "Obtain Blaze Pet (Uncommon)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blaze_rare",
+      "name": "Obtain Blaze Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blaze_epic",
+      "name": "Obtain Blaze Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_blaze_legendary",
+      "name": "Obtain Blaze Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_eerie_common",
+      "name": "Obtain Eerie Pet (Common)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_eerie_rare",
+      "name": "Obtain Eerie Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_eerie_legendary",
+      "name": "Obtain Eerie Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_goblin_legendary",
+      "name": "Obtain Goblin Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jellyfish_epic",
+      "name": "Obtain Jellyfish Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_jellyfish_legendary",
+      "name": "Obtain Jellyfish Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_kuudra_common",
+      "name": "Obtain Kuudra Pet (Common)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_kuudra_uncommon",
+      "name": "Obtain Kuudra Pet (Uncommon)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_kuudra_rare",
+      "name": "Obtain Kuudra Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_kuudra_epic",
+      "name": "Obtain Kuudra Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_kuudra_legendary",
+      "name": "Obtain Kuudra Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_mammoth_legendary",
+      "name": "Obtain Mammoth Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_parrot_epic",
+      "name": "Obtain Parrot Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_parrot_legendary",
+      "name": "Obtain Parrot Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_skeleton_horse_legendary",
+      "name": "Obtain Skeleton Horse Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_snowman_legendary",
+      "name": "Obtain Snowman Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_snowman_mythic",
+      "name": "Obtain Snowman Pet (Mythic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_spinosaurus_legendary",
+      "name": "Obtain Spinosaurus Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_t_rex_legendary",
+      "name": "Obtain T-Rex Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_turtle_epic",
+      "name": "Obtain Turtle Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_turtle_legendary",
+      "name": "Obtain Turtle Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_droplet_wisp_uncommon",
+      "name": "Obtain Droplet Wisp Pet (Uncommon)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_droplet_wisp_rare",
+      "name": "Obtain Droplet Wisp Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_droplet_wisp_epic",
+      "name": "Obtain Droplet Wisp Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_droplet_wisp_legendary",
+      "name": "Obtain Droplet Wisp Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_frost_wisp_uncommon",
+      "name": "Obtain Frost Wisp Pet (Uncommon)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_frost_wisp_rare",
+      "name": "Obtain Frost Wisp Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_frost_wisp_epic",
+      "name": "Obtain Frost Wisp Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_frost_wisp_legendary",
+      "name": "Obtain Frost Wisp Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacial_wisp_uncommon",
+      "name": "Obtain Glacial Wisp Pet (Uncommon)",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacial_wisp_rare",
+      "name": "Obtain Glacial Wisp Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacial_wisp_epic",
+      "name": "Obtain Glacial Wisp Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_glacial_wisp_legendary",
+      "name": "Obtain Glacial Wisp Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ender_dragon_epic",
+      "name": "Obtain Ender Dragon Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_ender_dragon_legendary",
+      "name": "Obtain Ender Dragon Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_golden_dragon_legendary",
+      "name": "Obtain Golden Dragon Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_phoenix_special",
+      "name": "Obtain Phoenix Pet (Special)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_scatha_rare",
+      "name": "Obtain Scatha Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_scatha_epic",
+      "name": "Obtain Scatha Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_scatha_legendary",
+      "name": "Obtain Scatha Pet (Legendary)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_subzero_wisp_uncommon",
+      "name": "Obtain Subzero Wisp Pet (Uncommon)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_subzero_wisp_rare",
+      "name": "Obtain Subzero Wisp Pet (Rare)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_subzero_wisp_epic",
+      "name": "Obtain Subzero Wisp Pet (Epic)",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "pet_subzero_wisp_legendary",
+      "name": "Obtain Subzero Wisp Pet (Legendary)",
       "difficulty": 7,
       "xp": {
         "skyblock": 1
