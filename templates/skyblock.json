@@ -29074,7 +29074,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bee_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bee_rare",
@@ -29084,7 +29090,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bee_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bee_epic",
@@ -29094,7 +29106,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bee_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bee_legendary",
@@ -29104,7 +29122,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bee_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bee_mythic",
@@ -29114,7 +29138,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bee_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_grandma_wolf_common",
@@ -29134,7 +29164,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_grandma_wolf_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_grandma_wolf_rare",
@@ -29144,7 +29180,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_grandma_wolf_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_grandma_wolf_epic",
@@ -29154,7 +29196,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_grandma_wolf_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_grandma_wolf_legendary",
@@ -29164,7 +29212,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_grandma_wolf_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_chicken_common",
@@ -29184,7 +29238,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_chicken_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_chicken_rare",
@@ -29194,7 +29254,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_chicken_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_chicken_epic",
@@ -29204,7 +29270,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_chicken_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_chicken_legendary",
@@ -29214,7 +29286,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_chicken_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_elephant_common",
@@ -29234,7 +29312,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_elephant_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_elephant_rare",
@@ -29244,7 +29328,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_elephant_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_elephant_epic",
@@ -29254,7 +29344,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_elephant_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_elephant_legendary",
@@ -29264,7 +29360,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_elephant_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_elephant_mythic",
@@ -29274,7 +29376,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_elephant_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_enderman_common",
@@ -29294,7 +29402,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_enderman_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_enderman_rare",
@@ -29304,7 +29418,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_enderman_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_enderman_epic",
@@ -29314,7 +29434,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_enderman_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_enderman_legendary",
@@ -29324,7 +29450,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_enderman_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_enderman_mythic",
@@ -29334,7 +29466,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_enderman_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_jerry_common",
@@ -29354,7 +29492,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_jerry_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_jerry_rare",
@@ -29364,7 +29508,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_jerry_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_jerry_epic",
@@ -29374,7 +29524,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_jerry_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_jerry_legendary",
@@ -29384,7 +29540,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_jerry_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_jerry_mythic",
@@ -29394,7 +29556,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_jerry_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_pig_common",
@@ -29414,7 +29582,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pig_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_pig_rare",
@@ -29424,7 +29598,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pig_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_pig_epic",
@@ -29434,7 +29614,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pig_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_pig_legendary",
@@ -29444,7 +29630,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pig_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rabbit_common",
@@ -29464,7 +29656,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rabbit_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rabbit_rare",
@@ -29474,7 +29672,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rabbit_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rabbit_epic",
@@ -29484,7 +29688,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rabbit_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rabbit_legendary",
@@ -29494,7 +29704,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rabbit_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rabbit_mythic",
@@ -29504,7 +29720,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rabbit_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rock_common",
@@ -29524,7 +29746,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rock_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rock_rare",
@@ -29534,7 +29762,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rock_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rock_epic",
@@ -29544,7 +29778,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rock_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rock_legendary",
@@ -29554,7 +29794,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rock_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_silverfish_common",
@@ -29574,7 +29820,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_silverfish_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_silverfish_rare",
@@ -29584,7 +29836,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_silverfish_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_silverfish_epic",
@@ -29594,7 +29852,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_silverfish_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_silverfish_legendary",
@@ -29604,7 +29868,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_silverfish_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_tiger_common",
@@ -29624,7 +29894,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_tiger_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_tiger_rare",
@@ -29634,7 +29910,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_tiger_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_tiger_epic",
@@ -29644,7 +29926,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_tiger_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_tiger_legendary",
@@ -29654,7 +29942,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_tiger_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_armadillo_common",
@@ -29674,7 +29968,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_armadillo_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_armadillo_rare",
@@ -29684,7 +29984,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_armadillo_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_armadillo_epic",
@@ -29694,7 +30000,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_armadillo_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_armadillo_legendary",
@@ -29704,7 +30016,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_armadillo_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_armadillo_mythic",
@@ -29714,7 +30032,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_armadillo_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_blue_whale_common",
@@ -29734,7 +30058,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blue_whale_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_blue_whale_rare",
@@ -29744,7 +30074,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blue_whale_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_blue_whale_epic",
@@ -29754,7 +30090,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blue_whale_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_blue_whale_legendary",
@@ -29764,7 +30106,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blue_whale_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_dolphin_common",
@@ -29784,7 +30132,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_dolphin_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_dolphin_rare",
@@ -29794,7 +30148,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_dolphin_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_dolphin_epic",
@@ -29804,7 +30164,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_dolphin_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_dolphin_legendary",
@@ -29814,7 +30180,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_dolphin_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_giraffe_common",
@@ -29834,7 +30206,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_giraffe_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_giraffe_rare",
@@ -29844,7 +30222,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_giraffe_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_giraffe_epic",
@@ -29854,7 +30238,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_giraffe_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_giraffe_legendary",
@@ -29864,7 +30254,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_giraffe_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_griffin_common",
@@ -29884,7 +30280,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_griffin_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_griffin_rare",
@@ -29894,7 +30296,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_griffin_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_griffin_epic",
@@ -29904,7 +30312,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_griffin_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_griffin_legendary",
@@ -29914,7 +30328,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_griffin_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_griffin_mythic",
@@ -29924,7 +30344,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_griffin_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_hound_epic",
@@ -29944,7 +30370,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_hound_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_lion_common",
@@ -29964,7 +30396,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_lion_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_lion_rare",
@@ -29974,7 +30412,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_lion_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_lion_epic",
@@ -29984,7 +30428,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_lion_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_lion_legendary",
@@ -29994,7 +30444,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_lion_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_monkey_common",
@@ -30014,7 +30470,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_monkey_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_monkey_rare",
@@ -30024,7 +30486,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_monkey_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_monkey_epic",
@@ -30034,7 +30502,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_monkey_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_monkey_legendary",
@@ -30044,7 +30518,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_monkey_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ocelot_common",
@@ -30064,7 +30544,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_ocelot_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ocelot_rare",
@@ -30074,7 +30560,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_ocelot_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ocelot_epic",
@@ -30084,7 +30576,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_ocelot_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ocelot_legendary",
@@ -30094,7 +30592,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_ocelot_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_reindeer_legendary",
@@ -30124,7 +30628,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rift_ferret_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wolf_common",
@@ -30144,7 +30654,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wolf_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wolf_rare",
@@ -30154,7 +30670,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wolf_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wolf_epic",
@@ -30164,7 +30686,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wolf_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wolf_legendary",
@@ -30174,7 +30702,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wolf_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ammonite_legendary",
@@ -30204,7 +30738,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bal_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_endermite_common",
@@ -30224,7 +30764,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_endermite_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_endermite_rare",
@@ -30234,7 +30780,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_endermite_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_endermite_epic",
@@ -30244,7 +30796,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_endermite_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_endermite_legendary",
@@ -30254,7 +30812,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_endermite_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_endermite_mythic",
@@ -30264,7 +30828,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_endermite_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_flying_fish_rare",
@@ -30284,7 +30854,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_flying_fish_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_flying_fish_legendary",
@@ -30294,7 +30870,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_flying_fish_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_flying_fish_mythic",
@@ -30304,7 +30886,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_flying_fish_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_glacite_golem_common",
@@ -30324,7 +30912,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_glacite_golem_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_glacite_golem_rare",
@@ -30334,7 +30928,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_glacite_golem_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_glacite_golem_epic",
@@ -30344,7 +30944,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_glacite_golem_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_glacite_golem_legendary",
@@ -30354,7 +30960,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_glacite_golem_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_golem_epic",
@@ -30374,7 +30986,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_golem_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_guardian_common",
@@ -30394,7 +31012,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_guardian_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_guardian_rare",
@@ -30404,7 +31028,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_guardian_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_guardian_epic",
@@ -30414,7 +31044,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_guardian_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_guardian_legendary",
@@ -30424,7 +31060,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_guardian_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_guardian_mythic",
@@ -30434,7 +31076,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_guardian_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_horse_common",
@@ -30454,7 +31102,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_horse_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_horse_rare",
@@ -30464,7 +31118,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_horse_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_horse_epic",
@@ -30474,7 +31134,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_horse_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_horse_legendary",
@@ -30484,7 +31150,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_horse_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mithril_golem_common",
@@ -30504,7 +31176,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mithril_golem_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mithril_golem_rare",
@@ -30514,7 +31192,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mithril_golem_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mithril_golem_epic",
@@ -30524,7 +31208,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mithril_golem_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mithril_golem_legendary",
@@ -30534,7 +31224,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mithril_golem_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mithril_golem_mythic",
@@ -30544,7 +31240,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mithril_golem_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mole_legendary",
@@ -30574,7 +31276,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_sheep_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_sheep_rare",
@@ -30584,7 +31292,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_sheep_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_sheep_epic",
@@ -30594,7 +31308,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_sheep_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_sheep_legendary",
@@ -30604,7 +31324,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_sheep_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_skeleton_common",
@@ -30624,7 +31350,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_skeleton_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_skeleton_rare",
@@ -30634,7 +31366,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_skeleton_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_skeleton_epic",
@@ -30644,7 +31382,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_skeleton_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_skeleton_legendary",
@@ -30654,7 +31398,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_skeleton_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_spider_common",
@@ -30674,7 +31424,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_spider_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_spider_rare",
@@ -30684,7 +31440,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_spider_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_spider_epic",
@@ -30694,7 +31456,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_spider_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_spider_legendary",
@@ -30704,7 +31472,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_spider_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_spider_mythic",
@@ -30714,7 +31488,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_spider_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_spirit_epic",
@@ -30734,7 +31514,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_spirit_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_squid_common",
@@ -30754,7 +31540,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_squid_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_squid_rare",
@@ -30764,7 +31556,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_squid_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_squid_epic",
@@ -30774,7 +31572,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_squid_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_squid_legendary",
@@ -30784,7 +31588,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_squid_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wither_skeleton_common",
@@ -30804,7 +31614,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wither_skeleton_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wither_skeleton_rare",
@@ -30814,7 +31630,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wither_skeleton_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wither_skeleton_epic",
@@ -30824,7 +31646,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wither_skeleton_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_wither_skeleton_legendary",
@@ -30834,7 +31662,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_wither_skeleton_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_zombie_common",
@@ -30854,7 +31688,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_zombie_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_zombie_rare",
@@ -30864,7 +31704,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_zombie_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_zombie_epic",
@@ -30874,7 +31720,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_zombie_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_zombie_legendary",
@@ -30884,7 +31736,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_zombie_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_baby_yeti_common",
@@ -30904,7 +31762,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_baby_yeti_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_baby_yeti_rare",
@@ -30914,7 +31778,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_baby_yeti_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_baby_yeti_epic",
@@ -30924,7 +31794,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_baby_yeti_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_baby_yeti_legendary",
@@ -30934,7 +31810,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_baby_yeti_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_baby_yeti_mythic",
@@ -30944,7 +31826,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_baby_yeti_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bat_common",
@@ -30964,7 +31852,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bat_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bat_rare",
@@ -30974,7 +31868,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bat_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bat_epic",
@@ -30984,7 +31884,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bat_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bat_legendary",
@@ -30994,7 +31900,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bat_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_bat_mythic",
@@ -31004,7 +31916,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_bat_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_black_cat_legendary",
@@ -31024,7 +31942,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_black_cat_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ghoul_epic",
@@ -31044,7 +31968,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_ghoul_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_magma_cube_common",
@@ -31064,7 +31994,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_magma_cube_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_magma_cube_rare",
@@ -31074,7 +32010,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_magma_cube_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_magma_cube_epic",
@@ -31084,7 +32026,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_magma_cube_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_magma_cube_legendary",
@@ -31094,7 +32042,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_magma_cube_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mooshroom_cow_common",
@@ -31114,7 +32068,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mooshroom_cow_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mooshroom_cow_rare",
@@ -31124,7 +32084,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mooshroom_cow_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mooshroom_cow_epic",
@@ -31134,7 +32100,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mooshroom_cow_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mooshroom_cow_legendary",
@@ -31144,7 +32116,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_mooshroom_cow_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_megalodon_epic",
@@ -31164,7 +32142,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_megalodon_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_owl_legendary",
@@ -31194,7 +32178,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pigman_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_pigman_rare",
@@ -31204,7 +32194,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pigman_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_pigman_epic",
@@ -31214,7 +32210,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pigman_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_pigman_legendary",
@@ -31224,7 +32226,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_pigman_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_rat_legendary",
@@ -31244,7 +32252,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_rat_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_slug_epic",
@@ -31264,7 +32278,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_slug_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_snail_common",
@@ -31284,7 +32304,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_snail_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_snail_rare",
@@ -31294,7 +32320,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_snail_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_snail_epic",
@@ -31304,7 +32336,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_snail_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_snail_legendary",
@@ -31314,7 +32352,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_snail_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_tarantula_epic",
@@ -31334,7 +32378,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_tarantula_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_tarantula_mythic",
@@ -31344,7 +32394,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_tarantula_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ankylosaurus_legendary",
@@ -31374,7 +32430,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blaze_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_blaze_rare",
@@ -31384,7 +32446,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blaze_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_blaze_epic",
@@ -31394,7 +32462,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blaze_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_blaze_legendary",
@@ -31404,7 +32478,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_blaze_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_eerie_common",
@@ -31424,7 +32504,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_eerie_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_eerie_legendary",
@@ -31434,7 +32520,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_eerie_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_goblin_legendary",
@@ -31464,7 +32556,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_jellyfish_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_kuudra_common",
@@ -31484,7 +32582,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_kuudra_common"
+          }
+        ]
+      }
     },
     {
       "id": "pet_kuudra_rare",
@@ -31494,7 +32598,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_kuudra_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_kuudra_epic",
@@ -31504,7 +32614,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_kuudra_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_kuudra_legendary",
@@ -31514,7 +32630,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_kuudra_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_mammoth_legendary",
@@ -31544,7 +32666,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_parrot_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_skeleton_horse_legendary",
@@ -31574,7 +32702,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_snowman_legendary"
+          }
+        ]
+      }
     },
     {
       "id": "pet_spinosaurus_legendary",
@@ -31614,7 +32748,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_turtle_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_droplet_wisp_uncommon",
@@ -31634,7 +32774,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_droplet_wisp_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_droplet_wisp_epic",
@@ -31644,7 +32790,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_droplet_wisp_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_droplet_wisp_legendary",
@@ -31654,7 +32806,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_droplet_wisp_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_frost_wisp_uncommon",
@@ -31674,7 +32832,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_frost_wisp_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_frost_wisp_epic",
@@ -31684,7 +32848,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_frost_wisp_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_frost_wisp_legendary",
@@ -31694,7 +32864,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_frost_wisp_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_glacial_wisp_uncommon",
@@ -31714,7 +32890,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_glacial_wisp_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_glacial_wisp_epic",
@@ -31724,7 +32906,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_glacial_wisp_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_glacial_wisp_legendary",
@@ -31734,7 +32922,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_glacial_wisp_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_ender_dragon_epic",
@@ -31754,7 +32948,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_ender_dragon_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_golden_dragon_legendary",
@@ -31794,7 +32994,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_scatha_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_scatha_legendary",
@@ -31804,7 +33010,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_scatha_epic"
+          }
+        ]
+      }
     },
     {
       "id": "pet_subzero_wisp_uncommon",
@@ -31824,7 +33036,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_subzero_wisp_uncommon"
+          }
+        ]
+      }
     },
     {
       "id": "pet_subzero_wisp_epic",
@@ -31834,7 +33052,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_subzero_wisp_rare"
+          }
+        ]
+      }
     },
     {
       "id": "pet_subzero_wisp_legendary",
@@ -31844,7 +33068,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "pet_subzero_wisp_epic"
+          }
+        ]
+      }
     },
     {
       "id": "collection_copper_1",
