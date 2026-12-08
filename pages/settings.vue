@@ -6,13 +6,14 @@
 
         <TabSwitcher
             v-model="selectedTab"
-            :options="['Appearance', 'Profile Management', 'Stream Overlay', 'About']"
+            :options="['Appearance', 'Profile Management', 'Auto-Sync', 'Stream Overlay', 'About']"
         />
 
         <div class="settings-content">
             <KeepAlive>
                 <SettingsAppearance v-if="selectedTab == 'Appearance'" />
                 <SettingsProfileManagement v-else-if="selectedTab == 'Profile Management'" />
+                <SettingsHypixelSync v-else-if="selectedTab == 'Auto-Sync'" />
                 <SettingsStreamOverlay v-else-if="selectedTab == 'Stream Overlay'" />
                 <SettingsAbout v-else-if="selectedTab == 'About'" />
             </KeepAlive>
