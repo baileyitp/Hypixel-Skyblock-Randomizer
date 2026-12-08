@@ -24871,7 +24871,13 @@
     {
       "id": "museum_adaptive_blade",
       "name": "Museum: Adaptive Blade",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_scarf_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25275,7 +25281,13 @@
     {
       "id": "museum_necromancer_sword",
       "name": "Museum: Necromancer Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sadan_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
