@@ -17326,7 +17326,19 @@
       "difficulty": 5
     },
     {
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_honeycomb_8"
+          },
+          {
+            "goal": "collection_helix_log_2"
+          },
+          {
+            "goal": "collection_hemovibe_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17389,7 +17401,13 @@
     {
       "id": "museum_fancy_sword",
       "name": "Museum: Fancy Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gold_ingot_2"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17880,6 +17898,9 @@
         "all": [
           {
             "goal": "museum_wand_of_healing"
+          },
+          {
+            "goal": "collection_dark_oak_log_3"
           }
         ]
       },
@@ -18119,6 +18140,9 @@
         "all": [
           {
             "goal": "museum_edible_mace"
+          },
+          {
+            "goal": "collection_bone_5"
           }
         ]
       },
@@ -18191,7 +18215,13 @@
     {
       "id": "museum_spider_queens_stinger",
       "name": "Museum: Spider Queen's Stinger",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_dark_oak_log_3"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18248,6 +18278,9 @@
         "all": [
           {
             "goal": "museum_undead_sword"
+          },
+          {
+            "goal": "museum_crystallized_heart"
           }
         ]
       },
@@ -18278,7 +18311,13 @@
     {
       "id": "museum_soul_esoward",
       "name": "Museum: Soul Esoward",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_birch_log_5"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18354,6 +18393,9 @@
         "all": [
           {
             "goal": "collection_rotten_flesh_7"
+          },
+          {
+            "goal": "museum_zombies_heart"
           }
         ]
       },
@@ -18389,7 +18431,13 @@
     {
       "id": "museum_golem_sword",
       "name": "Museum: Golem Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_iron_ingot_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18494,7 +18542,13 @@
     {
       "id": "museum_emerald_blade",
       "name": "Museum: Emerald Blade",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_emerald_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18603,7 +18657,13 @@
     {
       "id": "museum_zombie_armor",
       "name": "Museum: Zombie Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_zombies_heart"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18618,6 +18678,9 @@
         "all": [
           {
             "goal": "museum_ancestral_spade"
+          },
+          {
+            "goal": "collection_gold_ingot_8"
           }
         ]
       },
@@ -18657,6 +18720,9 @@
         "all": [
           {
             "goal": "museum_zombie_sword"
+          },
+          {
+            "goal": "collection_gold_ingot_8"
           }
         ]
       },
@@ -18796,7 +18862,16 @@
     {
       "id": "museum_voodoo_doll",
       "name": "Museum: Voodoo Doll",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ghast_tear_3"
+          },
+          {
+            "goal": "museum_crystallized_heart"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18939,7 +19014,13 @@
     {
       "id": "museum_gloomlock_grimoire",
       "name": "Museum: Gloomlock Grimoire",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gunpowder_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18950,7 +19031,13 @@
     {
       "id": "museum_souls_rebound",
       "name": "Museum: Souls Rebound",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ghast_tear_3"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19383,7 +19470,13 @@
     {
       "id": "museum_runaans_bow",
       "name": "Museum: Runaan's Bow",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_bone_5"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19527,6 +19620,9 @@
           },
           {
             "goal": "museum_undead_sword"
+          },
+          {
+            "goal": "museum_revived_heart"
           }
         ]
       },
@@ -19575,6 +19671,9 @@
           },
           {
             "goal": "museum_zombie_armor"
+          },
+          {
+            "goal": "collection_diamond_8"
           }
         ]
       },
@@ -19599,7 +19698,13 @@
     {
       "id": "museum_yeti_sword",
       "name": "Museum: Yeti Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_iron_ingot_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19673,6 +19778,9 @@
           },
           {
             "goal": "museum_armor_of_growth"
+          },
+          {
+            "goal": "collection_fig_log_2"
           }
         ]
       },
@@ -19719,7 +19827,13 @@
     {
       "id": "museum_sword_of_revelations",
       "name": "Museum: Sword of Revelations",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gold_ingot_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19758,7 +19872,13 @@
     {
       "id": "museum_reaper_scythe",
       "name": "Museum: Reaper Scythe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_reaper_falchion"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20074,7 +20194,13 @@
     {
       "id": "museum_thermodynamic_armor",
       "name": "Museum: Thermodynamic Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sugar_cane_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20089,6 +20215,9 @@
         "all": [
           {
             "goal": "museum_sword_of_revelations"
+          },
+          {
+            "goal": "collection_gold_ingot_8"
           }
         ]
       },
@@ -20146,7 +20275,13 @@
     {
       "id": "museum_manticore_claw",
       "name": "Museum: Manticore Claw",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gold_ingot_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20161,6 +20296,9 @@
         "all": [
           {
             "goal": "museum_tarantula_armor"
+          },
+          {
+            "goal": "collection_iron_ingot_7"
           }
         ]
       },
@@ -20328,7 +20466,13 @@
     {
       "id": "museum_golden_fleece",
       "name": "Museum: Golden Fleece",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gold_ingot_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20343,6 +20487,9 @@
         "all": [
           {
             "goal": "museum_crown_of_greed"
+          },
+          {
+            "goal": "collection_gold_ingot_8"
           }
         ]
       },
@@ -20379,7 +20526,16 @@
     {
       "id": "museum_demonslayer_gauntlet",
       "name": "Museum: Demonslayer Gauntlet",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_glowstone_dust_5"
+          },
+          {
+            "goal": "collection_raw_rabbit_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20394,6 +20550,9 @@
         "all": [
           {
             "goal": "museum_challenger_armor"
+          },
+          {
+            "goal": "collection_gold_ingot_8"
           }
         ]
       },
@@ -20447,7 +20606,16 @@
     {
       "id": "museum_warden_helmet",
       "name": "Museum: Warden Helmet",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_revived_heart"
+          },
+          {
+            "goal": "collection_iron_ingot_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20549,6 +20717,9 @@
           },
           {
             "goal": "museum_radiant_power_orb"
+          },
+          {
+            "goal": "collection_helix_log_6"
           }
         ]
       },
@@ -20573,7 +20744,13 @@
     {
       "id": "museum_shimmering_light_armor",
       "name": "Museum: Shimmering Light Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_mycelium_9"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20843,7 +21020,13 @@
     {
       "id": "museum_haymaker_armor",
       "name": "Museum: Haymaker Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_wheat_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21421,6 +21604,9 @@
         "all": [
           {
             "goal": "collection_pumpkin_11"
+          },
+          {
+            "goal": "museum_farmer_boots"
           }
         ]
       },
@@ -21594,7 +21780,13 @@
     {
       "id": "museum_cropie_armor",
       "name": "Museum: Cropie Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_carrot_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21814,7 +22006,13 @@
     {
       "id": "museum_squash_armor",
       "name": "Museum: Squash Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_melon_slice_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21825,7 +22023,13 @@
     {
       "id": "museum_fermento_armor",
       "name": "Museum: Fermento Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sugar_cane_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21836,7 +22040,19 @@
     {
       "id": "museum_helianthus_armor",
       "name": "Museum: Helianthus Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_wild_rose_4"
+          },
+          {
+            "goal": "collection_sunflower_4"
+          },
+          {
+            "goal": "collection_moonflower_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21971,6 +22187,9 @@
           },
           {
             "goal": "museum_golemheart_ripper"
+          },
+          {
+            "goal": "collection_gold_ingot_2"
           }
         ]
       },
@@ -22234,7 +22453,13 @@
     {
       "id": "museum_flamebreaker_armor",
       "name": "Museum: Flamebreaker Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_hard_stone_3"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22551,7 +22776,16 @@
     {
       "id": "museum_enchanted_clock",
       "name": "Museum: Enchanted Clock",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gold_ingot_8"
+          },
+          {
+            "goal": "collection_timite_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22631,6 +22865,9 @@
         "all": [
           {
             "goal": "collection_gemstone_11"
+          },
+          {
+            "goal": "collection_gold_ingot_8"
           }
         ]
       },
@@ -23122,6 +23359,9 @@
         "all": [
           {
             "goal": "collection_lily_pad_5"
+          },
+          {
+            "goal": "collection_raw_cod_6"
           }
         ]
       },
@@ -23180,7 +23420,13 @@
     {
       "id": "museum_stereo_pants",
       "name": "Museum: Stereo Pants",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sponge_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23359,6 +23605,9 @@
         "all": [
           {
             "goal": "collection_lotus_5"
+          },
+          {
+            "goal": "collection_lily_pad_4"
           }
         ]
       },
@@ -23379,6 +23628,9 @@
           },
           {
             "goal": "museum_froggles"
+          },
+          {
+            "goal": "collection_lily_pad_4"
           }
         ]
       },
@@ -23486,6 +23738,9 @@
         "all": [
           {
             "goal": "collection_lotus_8"
+          },
+          {
+            "goal": "collection_raw_cod_6"
           }
         ]
       },
@@ -23650,7 +23905,13 @@
     {
       "id": "museum_tera_shell_necklace",
       "name": "Museum: Tera Shell Necklace",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_mycelium_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24235,6 +24496,9 @@
         "all": [
           {
             "goal": "collection_mangrove_log_4"
+          },
+          {
+            "goal": "collection_sea_lumies_2"
           }
         ]
       },
@@ -24306,6 +24570,12 @@
         "all": [
           {
             "goal": "collection_ruby_veilshroom_9"
+          },
+          {
+            "goal": "collection_helix_log_6"
+          },
+          {
+            "goal": "collection_mangrove_log_8"
           }
         ]
       },
@@ -24323,6 +24593,12 @@
         "all": [
           {
             "goal": "museum_moonglade_belt"
+          },
+          {
+            "goal": "collection_helix_log_6"
+          },
+          {
+            "goal": "collection_rotten_flesh_2"
           }
         ]
       },
@@ -24340,6 +24616,15 @@
         "all": [
           {
             "goal": "collection_honeycomb_9"
+          },
+          {
+            "goal": "collection_helix_log_6"
+          },
+          {
+            "goal": "collection_hemovibe_6"
+          },
+          {
+            "goal": "collection_mangrove_log_3"
           }
         ]
       },
@@ -25259,7 +25544,13 @@
     {
       "id": "museum_adaptive_armor",
       "name": "Museum: Adaptive Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_the_professor_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25451,7 +25742,13 @@
     {
       "id": "museum_shadow_assassin_armor",
       "name": "Museum: Shadow Assassin Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_livid_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25705,6 +26002,9 @@
         "all": [
           {
             "goal": "collection_tender_wood_1"
+          },
+          {
+            "goal": "collection_fig_log_2"
           }
         ]
       },
@@ -25798,6 +26098,9 @@
           },
           {
             "goal": "museum_abysmal_lasso"
+          },
+          {
+            "goal": "collection_mangrove_log_2"
           }
         ]
       },
@@ -25915,6 +26218,9 @@
           },
           {
             "goal": "museum_abysmal_lasso"
+          },
+          {
+            "goal": "collection_mangrove_log_6"
           }
         ]
       },
@@ -26055,6 +26361,9 @@
           },
           {
             "goal": "museum_small_pocket_black_hole"
+          },
+          {
+            "goal": "collection_helix_log_6"
           }
         ]
       },
@@ -26182,7 +26491,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_wheat_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_zombie_talisman",
@@ -26242,7 +26557,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_potato_3"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_campfire_initiate_badge",
@@ -26322,7 +26643,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_emerald_3"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_mediocre_ring_of_love",
@@ -26342,7 +26669,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sugar_cane_2"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_campfire_adept_badge",
@@ -26372,7 +26705,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_obsidian_3"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_zombie_ring",
@@ -26382,7 +26721,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_zombie_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_feather_talisman",
@@ -26412,7 +26757,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_bone_5"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_spider_talisman",
@@ -26432,7 +26783,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_spider_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_frozen_chicken",
@@ -26562,7 +26919,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_oak_log_3"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_chumming_talisman",
@@ -26582,7 +26945,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_vaccine_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_campfire_cultist_badge",
@@ -26612,7 +26981,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sugar_cane_5"
+          },
+          {
+            "goal": "accessory_speed_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_candy_ring",
@@ -26632,7 +27010,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_emerald_5"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_candy_artifact",
@@ -26692,7 +27076,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_nether_wart_7"
+          },
+          {
+            "goal": "accessory_potion_affinity_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_lucky_hoof",
@@ -26722,7 +27115,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_feather_7"
+          },
+          {
+            "goal": "accessory_feather_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_new_year_cake_bag",
@@ -26752,7 +27154,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_cobblestone_7"
+          },
+          {
+            "goal": "accessory_haste_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_piggy_bank",
@@ -26762,7 +27173,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_porkchop_5"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_beastmaster_crest",
@@ -26772,7 +27189,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_leather_2"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_vaccine_artifact",
@@ -26782,7 +27205,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_vaccine_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_jakes_plushie",
@@ -26832,7 +27261,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_feather_9"
+          },
+          {
+            "goal": "accessory_feather_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_night_vision_charm",
@@ -26842,7 +27280,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_mushroom_7"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_sea_creature_talisman",
@@ -26862,7 +27306,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gemstone_6"
+          },
+          {
+            "goal": "accessory_talisman_of_power"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_talisman_of_power",
@@ -26882,7 +27335,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sugar_cane_9"
+          },
+          {
+            "goal": "accessory_speed_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_trapper_crest",
@@ -26922,7 +27384,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_experience_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_personal_deletor_4000",
@@ -26932,7 +27400,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_cobblestone_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_scarfs_studies",
@@ -26952,7 +27426,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_nether_wart_9"
+          },
+          {
+            "goal": "accessory_potion_affinity_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_scarfs_thesis",
@@ -26962,7 +27445,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_scarfs_studies"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_candy_relic",
@@ -26982,7 +27471,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_bone_5"
+          },
+          {
+            "goal": "accessory_wolf_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_bat_person_ring",
@@ -26992,7 +27490,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_bat_person_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_campfire_scion_badge",
@@ -27012,7 +27516,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ice_6"
+          },
+          {
+            "goal": "accessory_glacial_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_glacial_artifact",
@@ -27022,7 +27535,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ice_8"
+          },
+          {
+            "goal": "accessory_glacial_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_red_claw_ring",
@@ -27032,7 +27554,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_red_claw_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_titanium_talisman",
@@ -27072,7 +27600,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_cod_6"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_squash_ring",
@@ -27082,7 +27616,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_cropie_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_anitas_artifact",
@@ -27222,7 +27762,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lily_pad_4"
+          },
+          {
+            "goal": "accessory_healing_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_sea_creature_ring",
@@ -27232,7 +27781,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sponge_4"
+          },
+          {
+            "goal": "accessory_sea_creature_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_odgers_bronze_tooth",
@@ -27332,7 +27890,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_scarfs_thesis"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_razor_sharp_shark_tooth_necklace",
@@ -27352,7 +27916,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_bat_person_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_personal_deletor_5000",
@@ -27362,7 +27932,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_personal_deletor_4000"
+          },
+          {
+            "goal": "collection_iron_ingot_9"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_treasure_ring",
@@ -27372,7 +27951,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_treasure_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_tarantula_talisman",
@@ -27412,7 +27997,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_zombie_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_hunter_talisman",
@@ -27432,7 +28023,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_lucky_hoof"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_sea_creature_artifact",
@@ -27442,7 +28039,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sponge_8"
+          },
+          {
+            "goal": "accessory_sea_creature_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_campfire_god_badge",
@@ -27462,7 +28068,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_personal_compactor_4000"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_personal_compactor_6000",
@@ -27472,7 +28084,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_personal_compactor_5000"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_personal_compactor_7000",
@@ -27482,7 +28100,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_personal_compactor_6000"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_personal_deletor_6000",
@@ -27492,7 +28116,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_personal_deletor_5000"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_personal_deletor_7000",
@@ -27502,7 +28132,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_iron_ingot_7"
+          },
+          {
+            "goal": "accessory_personal_deletor_6000"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_spider_artifact",
@@ -27512,7 +28151,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_spider_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_fermento_artifact",
@@ -27522,7 +28167,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_squash_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_titanium_artifact",
@@ -27542,7 +28193,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_red_claw_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_draconic_talisman",
@@ -27592,7 +28249,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_ring_of_power"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_bait_ring",
@@ -27602,7 +28265,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ink_sac_8"
+          },
+          {
+            "goal": "collection_raw_cod_6"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_spiked_atrocity",
@@ -27612,7 +28284,19 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ink_sac_3"
+          },
+          {
+            "goal": "accessory_bait_ring"
+          },
+          {
+            "goal": "accessory_spiked_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_soulflow_pile",
@@ -27632,7 +28316,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_draconic_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_netherrack_looking_sunshade",
@@ -27652,7 +28342,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_soulflow_pile"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_pulse_ring",
@@ -27692,7 +28388,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_treasure_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_hunter_ring",
@@ -27702,7 +28404,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_hunter_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_shady_ring",
@@ -27832,7 +28540,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_draconic_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_ender_artifact",
@@ -27852,7 +28566,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_ender_artifact"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_crooked_artifact",
@@ -27882,7 +28602,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_wither_artifact"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_nether_artifact",
@@ -27932,7 +28658,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_soulflow_battery"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_master_skull_tier_5",
@@ -27982,7 +28714,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_burststopper_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_bingo_ring",
@@ -28062,7 +28800,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_burning_kuudra_core"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_infernal_kuudra_core",
@@ -28072,7 +28816,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_fiery_kuudra_core"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_relic_of_power",
@@ -31462,7 +32212,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lily_pad_9"
+          },
+          {
+            "goal": "collection_raw_cod_6"
+          }
+        ]
+      }
     },
     {
       "id": "museum_uncommon_hook",
@@ -31472,7 +32231,13 @@
         "skyblock": 2
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lily_pad_5"
+          }
+        ]
+      }
     },
     {
       "id": "museum_rare_hook",
@@ -31482,7 +32247,13 @@
         "skyblock": 3
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lily_pad_7"
+          }
+        ]
+      }
     },
     {
       "id": "museum_epic_hook",
@@ -31492,7 +32263,13 @@
         "skyblock": 5
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lily_pad_9"
+          }
+        ]
+      }
     },
     {
       "id": "museum_wolf_repellent",
@@ -31502,7 +32279,16 @@
         "skyblock": 6
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_fig_log_6"
+          },
+          {
+            "goal": "collection_iron_ingot_7"
+          }
+        ]
+      }
     },
     {
       "id": "museum_blood_injector",
@@ -31512,7 +32298,13 @@
         "skyblock": 6
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gold_ingot_8"
+          }
+        ]
+      }
     },
     {
       "id": "museum_wolfhound_armor",
@@ -31532,6 +32324,15 @@
           },
           {
             "goal": "museum_armor_of_growth"
+          },
+          {
+            "goal": "collection_fig_log_6"
+          },
+          {
+            "goal": "collection_mangrove_log_6"
+          },
+          {
+            "goal": "collection_gold_ingot_8"
           }
         ]
       }
@@ -31544,7 +32345,13 @@
         "skyblock": 12
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gold_ingot_8"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_autostep_talisman",
@@ -31604,7 +32411,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_cobblestone_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_experience_ring",
@@ -31624,7 +32437,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_emerald_5"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_spiked_talisman",
@@ -31644,7 +32463,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "accessory_spiked_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_fish_affinity_ring",
@@ -31654,7 +32479,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_cod_6"
+          },
+          {
+            "goal": "accessory_fish_affinity_talisman"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_fish_affinity_artifact",
@@ -31664,7 +32498,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_cod_6"
+          },
+          {
+            "goal": "accessory_fish_affinity_ring"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_fish_affinity_relic",
@@ -31674,7 +32517,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_cod_6"
+          },
+          {
+            "goal": "accessory_fish_affinity_artifact"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_fish_affinity_heirloom",
@@ -31684,7 +32536,16 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_cod_6"
+          },
+          {
+            "goal": "accessory_fish_affinity_relic"
+          }
+        ]
+      }
     },
     {
       "id": "slayer_sven_5",
