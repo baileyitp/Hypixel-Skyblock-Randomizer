@@ -17683,7 +17683,13 @@
     {
       "id": "museum_recluse_fang",
       "name": "Museum: Recluse Fang",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_spider_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17705,7 +17711,16 @@
     {
       "id": "museum_green_belt",
       "name": "Museum: Green Belt",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_yellow_belt"
+          },
+          {
+            "goal": "museum_white_belt"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17766,7 +17781,13 @@
     {
       "id": "museum_yellow_belt",
       "name": "Museum: Yellow Belt",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_white_belt"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17799,7 +17820,19 @@
     {
       "id": "museum_blue_belt",
       "name": "Museum: Blue Belt",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_green_belt"
+          },
+          {
+            "goal": "museum_yellow_belt"
+          },
+          {
+            "goal": "museum_white_belt"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17843,7 +17876,13 @@
     {
       "id": "museum_wand_of_mending",
       "name": "Museum: Wand of Mending",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_wand_of_healing"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17865,7 +17904,13 @@
     {
       "id": "museum_frosty_the_snow_blaster",
       "name": "Museum: Frosty the Snow Blaster",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_frosty_the_snow_cannon"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18070,7 +18115,13 @@
     {
       "id": "museum_shaman_sword",
       "name": "Museum: Shaman Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_edible_mace"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18081,7 +18132,22 @@
     {
       "id": "museum_brown_belt",
       "name": "Museum: Brown Belt",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_blue_belt"
+          },
+          {
+            "goal": "museum_green_belt"
+          },
+          {
+            "goal": "museum_yellow_belt"
+          },
+          {
+            "goal": "museum_white_belt"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18136,7 +18202,16 @@
     {
       "id": "museum_frosty_the_howitzer",
       "name": "Museum: Frosty the Howitzer",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_frosty_the_snow_blaster"
+          },
+          {
+            "goal": "museum_frosty_the_snow_cannon"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18169,7 +18244,13 @@
     {
       "id": "museum_revenant_falchion",
       "name": "Museum: Revenant Falchion",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_undead_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18180,7 +18261,13 @@
     {
       "id": "museum_witch_mask",
       "name": "Museum: Witch Mask",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_vampire_mask"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18246,7 +18333,13 @@
     {
       "id": "museum_mana_flux_power_orb",
       "name": "Museum: Mana Flux Power Orb",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_radiant_power_orb"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18340,7 +18433,13 @@
     {
       "id": "museum_crystallized_heart",
       "name": "Museum: Crystallized Heart",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_zombies_heart"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18428,7 +18527,16 @@
     {
       "id": "museum_wand_of_restoration",
       "name": "Museum: Wand of Restoration",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_wand_of_mending"
+          },
+          {
+            "goal": "museum_wand_of_healing"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18506,7 +18614,13 @@
     {
       "id": "museum_archaic_spade",
       "name": "Museum: Archaic Spade",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_ancestral_spade"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18539,7 +18653,13 @@
     {
       "id": "museum_ornate_zombie_sword",
       "name": "Museum: Ornate Zombie Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_zombie_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18589,7 +18709,16 @@
     {
       "id": "museum_vampire_witch_mask",
       "name": "Museum: Vampire Witch Mask",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_witch_mask"
+          },
+          {
+            "goal": "museum_vampire_mask"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18617,7 +18746,13 @@
     {
       "id": "museum_fancy_tuxedo",
       "name": "Museum: Fancy Tuxedo",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_cheap_tuxedo"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18683,7 +18818,13 @@
     {
       "id": "museum_voidedge_katana",
       "name": "Museum: Voidedge Katana",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_voidwalker_katana"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18694,7 +18835,16 @@
     {
       "id": "museum_tarantula_fang",
       "name": "Museum: Tarantula Fang",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_recluse_fang"
+          },
+          {
+            "goal": "museum_spider_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18716,7 +18866,13 @@
     {
       "id": "museum_revenant_armor",
       "name": "Museum: Revenant Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_zombie_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18822,7 +18978,13 @@
     {
       "id": "museum_synthesizer_v2",
       "name": "Museum: Synthesizer v2",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_synthesizer_v1"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18855,7 +19017,13 @@
     {
       "id": "museum_weirder_tuba",
       "name": "Museum: Weirder Tuba",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_weird_tuba"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18866,7 +19034,13 @@
     {
       "id": "museum_silk_edge_sword",
       "name": "Museum: Silk-Edge Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_leaping_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18899,7 +19073,16 @@
     {
       "id": "museum_pooch_sword",
       "name": "Museum: Pooch Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_shaman_sword"
+          },
+          {
+            "goal": "museum_edible_mace"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18943,7 +19126,16 @@
     {
       "id": "museum_florid_zombie_sword",
       "name": "Museum: Florid Zombie Sword",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_ornate_zombie_sword"
+          },
+          {
+            "goal": "museum_zombie_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19009,7 +19201,13 @@
     {
       "id": "museum_aspect_of_the_void",
       "name": "Museum: Aspect of the Void",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_aspect_of_the_end"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19070,7 +19268,16 @@
     {
       "id": "museum_revived_heart",
       "name": "Museum: Revived Heart",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_crystallized_heart"
+          },
+          {
+            "goal": "museum_zombies_heart"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19085,6 +19292,9 @@
         "all": [
           {
             "goal": "collection_wilted_berberis_3"
+          },
+          {
+            "goal": "museum_voodoo_doll"
           }
         ]
       },
@@ -19142,7 +19352,16 @@
     {
       "id": "museum_elegant_tuxedo",
       "name": "Museum: Elegant Tuxedo",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_fancy_tuxedo"
+          },
+          {
+            "goal": "museum_cheap_tuxedo"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19186,7 +19405,13 @@
     {
       "id": "museum_armor_of_the_pack",
       "name": "Museum: Armor of the Pack",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_armor_of_growth"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19197,7 +19422,16 @@
     {
       "id": "museum_vorpal_katana",
       "name": "Museum: Vorpal Katana",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_voidedge_katana"
+          },
+          {
+            "goal": "museum_voidwalker_katana"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19263,7 +19497,19 @@
     {
       "id": "museum_scorpion_foil",
       "name": "Museum: Scorpion Foil",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_tarantula_fang"
+          },
+          {
+            "goal": "museum_recluse_fang"
+          },
+          {
+            "goal": "museum_spider_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19274,7 +19520,16 @@
     {
       "id": "museum_reaper_falchion",
       "name": "Museum: Reaper Falchion",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_revenant_falchion"
+          },
+          {
+            "goal": "museum_undead_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19296,7 +19551,13 @@
     {
       "id": "museum_bat_person_armor",
       "name": "Museum: Bat Person Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_spooky_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19307,7 +19568,16 @@
     {
       "id": "museum_reaper_armor",
       "name": "Museum: Reaper Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_revenant_armor"
+          },
+          {
+            "goal": "museum_zombie_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19379,7 +19649,13 @@
     {
       "id": "museum_vanquisher_set",
       "name": "Museum: Vanquisher Set",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_crimson_hunter_set"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19390,7 +19666,16 @@
     {
       "id": "museum_mastiff_armor",
       "name": "Museum: Mastiff Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_armor_of_the_pack"
+          },
+          {
+            "goal": "museum_armor_of_growth"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19456,7 +19741,13 @@
     {
       "id": "museum_mosquito_shortbow",
       "name": "Museum: Mosquito Shortbow",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_spider_shortbow"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19517,7 +19808,16 @@
     {
       "id": "museum_deific_spade",
       "name": "Museum: Deific Spade",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_archaic_spade"
+          },
+          {
+            "goal": "museum_ancestral_spade"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19528,7 +19828,19 @@
     {
       "id": "museum_reaper_mask",
       "name": "Museum: Reaper Mask",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_revived_heart"
+          },
+          {
+            "goal": "museum_crystallized_heart"
+          },
+          {
+            "goal": "museum_zombies_heart"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19539,7 +19851,19 @@
     {
       "id": "museum_wand_of_atonement",
       "name": "Museum: Wand of Atonement",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_wand_of_restoration"
+          },
+          {
+            "goal": "museum_wand_of_mending"
+          },
+          {
+            "goal": "museum_wand_of_healing"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19554,6 +19878,9 @@
         "all": [
           {
             "goal": "collection_ice_11"
+          },
+          {
+            "goal": "museum_frozen_scythe"
           }
         ]
       },
@@ -19567,7 +19894,13 @@
     {
       "id": "museum_alert_flare",
       "name": "Museum: Alert Flare",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_warning_flare"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19639,7 +19972,13 @@
     {
       "id": "museum_mawdredge_dagger",
       "name": "Museum: Mawdredge Dagger",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_twilight_dagger"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19678,7 +20017,16 @@
     {
       "id": "museum_overflux_power_orb",
       "name": "Museum: Overflux Power Orb",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mana_flux_power_orb"
+          },
+          {
+            "goal": "museum_radiant_power_orb"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19689,7 +20037,13 @@
     {
       "id": "museum_kindlebane_dagger",
       "name": "Museum: Kindlebane Dagger",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_firedust_dagger"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19704,6 +20058,9 @@
         "all": [
           {
             "goal": "collection_ice_9"
+          },
+          {
+            "goal": "museum_blaze_armor"
           }
         ]
       },
@@ -19728,7 +20085,13 @@
     {
       "id": "museum_daedalus_blade",
       "name": "Museum: Daedalus Blade",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_sword_of_revelations"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19794,7 +20157,13 @@
     {
       "id": "museum_primordial_armor",
       "name": "Museum: Primordial Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_tarantula_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19805,7 +20174,13 @@
     {
       "id": "museum_perfect_armor_tier_xiii",
       "name": "Museum: Perfect Armor \\- Tier XIII",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_perfect_armor_tier_xii"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19893,7 +20268,19 @@
     {
       "id": "museum_atomsplit_katana",
       "name": "Museum: Atomsplit Katana",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_vorpal_katana"
+          },
+          {
+            "goal": "museum_voidedge_katana"
+          },
+          {
+            "goal": "museum_voidwalker_katana"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19915,7 +20302,22 @@
     {
       "id": "museum_sting",
       "name": "Museum: Sting",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_scorpion_foil"
+          },
+          {
+            "goal": "museum_tarantula_fang"
+          },
+          {
+            "goal": "museum_recluse_fang"
+          },
+          {
+            "goal": "museum_spider_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19937,7 +20339,13 @@
     {
       "id": "museum_crown_of_avarice",
       "name": "Museum: Crown of Avarice",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_crown_of_greed"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19948,7 +20356,19 @@
     {
       "id": "museum_halberd_of_the_shredded",
       "name": "Museum: Halberd of the Shredded",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_reaper_falchion"
+          },
+          {
+            "goal": "museum_revenant_falchion"
+          },
+          {
+            "goal": "museum_undead_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19970,7 +20390,13 @@
     {
       "id": "museum_mythos_armor",
       "name": "Museum: Mythos Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_challenger_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19992,7 +20418,25 @@
     {
       "id": "museum_black_belt",
       "name": "Museum: Black Belt",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_brown_belt"
+          },
+          {
+            "goal": "museum_blue_belt"
+          },
+          {
+            "goal": "museum_green_belt"
+          },
+          {
+            "goal": "museum_yellow_belt"
+          },
+          {
+            "goal": "museum_white_belt"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20025,7 +20469,13 @@
     {
       "id": "museum_flaming_flay",
       "name": "Museum: Flaming Flay",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_soul_whip"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20069,7 +20519,16 @@
     {
       "id": "museum_synthesizer_v3",
       "name": "Museum: Synthesizer v3",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_synthesizer_v2"
+          },
+          {
+            "goal": "museum_synthesizer_v1"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20080,7 +20539,19 @@
     {
       "id": "museum_plasmaflux_power_orb",
       "name": "Museum: Plasmaflux Power Orb",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_overflux_power_orb"
+          },
+          {
+            "goal": "museum_mana_flux_power_orb"
+          },
+          {
+            "goal": "museum_radiant_power_orb"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20124,7 +20595,13 @@
     {
       "id": "museum_annihilation_cloak",
       "name": "Museum: Annihilation Cloak",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_destruction_cloak"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20157,7 +20634,16 @@
     {
       "id": "museum_deathripper_dagger",
       "name": "Museum: Deathripper Dagger",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mawdredge_dagger"
+          },
+          {
+            "goal": "museum_twilight_dagger"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20168,7 +20654,16 @@
     {
       "id": "museum_pyrochaos_dagger",
       "name": "Museum: Pyrochaos Dagger",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_kindlebane_dagger"
+          },
+          {
+            "goal": "museum_firedust_dagger"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20190,7 +20685,16 @@
     {
       "id": "museum_sos_flare",
       "name": "Museum: SOS Flare",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_alert_flare"
+          },
+          {
+            "goal": "museum_warning_flare"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21464,6 +21968,9 @@
         "all": [
           {
             "goal": "collection_lapis_lazuli_3"
+          },
+          {
+            "goal": "museum_golemheart_ripper"
           }
         ]
       },
@@ -21477,7 +21984,13 @@
     {
       "id": "museum_bandaged_mithril_pickaxe",
       "name": "Museum: Bandaged Mithril Pickaxe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_fractured_mithril_pickaxe"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21488,7 +22001,16 @@
     {
       "id": "museum_mithril_pickaxe",
       "name": "Museum: Mithril Pickaxe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_bandaged_mithril_pickaxe"
+          },
+          {
+            "goal": "museum_fractured_mithril_pickaxe"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21510,7 +22032,13 @@
     {
       "id": "museum_heat_armor",
       "name": "Museum: Heat Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_miner_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21532,7 +22060,13 @@
     {
       "id": "museum_mithril_equipment",
       "name": "Museum: Mithril Equipment",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_speckled_equipment"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21554,7 +22088,13 @@
     {
       "id": "museum_mithril_lantern",
       "name": "Museum: Mithril Lantern",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_golemheart_lantern"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21565,7 +22105,13 @@
     {
       "id": "museum_lapis_armor",
       "name": "Museum: Lapis Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_prospector_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21587,7 +22133,13 @@
     {
       "id": "museum_titanium_pickaxe",
       "name": "Museum: Titanium Pickaxe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_rusty_titanium_pickaxe"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21631,7 +22183,19 @@
     {
       "id": "museum_refined_mithril_pickaxe",
       "name": "Museum: Refined Mithril Pickaxe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mithril_pickaxe"
+          },
+          {
+            "goal": "museum_bandaged_mithril_pickaxe"
+          },
+          {
+            "goal": "museum_fractured_mithril_pickaxe"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21653,7 +22217,13 @@
     {
       "id": "museum_armor_of_yog",
       "name": "Museum: Armor of Yog",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_flamebreaker_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21697,7 +22267,16 @@
     {
       "id": "museum_titanium_equipment",
       "name": "Museum: Titanium Equipment",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mithril_equipment"
+          },
+          {
+            "goal": "museum_speckled_equipment"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21730,7 +22309,16 @@
     {
       "id": "museum_polished_titanium_pickaxe",
       "name": "Museum: Polished Titanium Pickaxe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_pickaxe"
+          },
+          {
+            "goal": "museum_rusty_titanium_pickaxe"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21752,7 +22340,13 @@
     {
       "id": "museum_mineral_armor",
       "name": "Museum: Mineral Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_hardened_diamond_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21785,7 +22379,16 @@
     {
       "id": "museum_titanium_lantern",
       "name": "Museum: Titanium Lantern",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mithril_lantern"
+          },
+          {
+            "goal": "museum_golemheart_lantern"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21796,7 +22399,13 @@
     {
       "id": "museum_gemstone_drill_lt_522",
       "name": "Museum: Gemstone Drill LT-522",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_ruby_drill_tx_15"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21818,7 +22427,13 @@
     {
       "id": "museum_titanium_plated_drill_engine",
       "name": "Museum: Titanium-Plated Drill Engine",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mithril_plated_drill_engine"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21829,7 +22444,13 @@
     {
       "id": "museum_pesto_goblin_omelette",
       "name": "Museum: Pesto Goblin Omelette",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_goblin_omelette"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21873,7 +22494,13 @@
     {
       "id": "museum_titanium_infused_fuel_tank",
       "name": "Museum: Titanium-Infused Fuel Tank",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mithril_infused_fuel_tank"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21884,7 +22511,16 @@
     {
       "id": "museum_topaz_drill_kgr_12",
       "name": "Museum: Topaz Drill KGR-12",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_gemstone_drill_lt_522"
+          },
+          {
+            "goal": "museum_ruby_drill_tx_15"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21895,7 +22531,16 @@
     {
       "id": "museum_glossy_mineral_armor",
       "name": "Museum: Glossy Mineral Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mineral_armor"
+          },
+          {
+            "goal": "museum_hardened_diamond_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21917,7 +22562,16 @@
     {
       "id": "museum_ruby_polished_drill_engine",
       "name": "Museum: Ruby-Polished Drill Engine",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_plated_drill_engine"
+          },
+          {
+            "goal": "museum_mithril_plated_drill_engine"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21950,7 +22604,19 @@
     {
       "id": "museum_glacite_lantern",
       "name": "Museum: Glacite Lantern",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_lantern"
+          },
+          {
+            "goal": "museum_mithril_lantern"
+          },
+          {
+            "goal": "museum_golemheart_lantern"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21989,7 +22655,13 @@
     {
       "id": "museum_mithril_drill_sx_r326",
       "name": "Museum: Mithril Drill SX-R326",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mithril_drill_sx_r226"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22000,7 +22672,19 @@
     {
       "id": "museum_sapphire_polished_drill_engine",
       "name": "Museum: Sapphire-Polished Drill Engine",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_ruby_polished_drill_engine"
+          },
+          {
+            "goal": "museum_titanium_plated_drill_engine"
+          },
+          {
+            "goal": "museum_mithril_plated_drill_engine"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22011,7 +22695,16 @@
     {
       "id": "museum_gemstone_fuel_tank",
       "name": "Museum: Gemstone Fuel Tank",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_infused_fuel_tank"
+          },
+          {
+            "goal": "museum_mithril_infused_fuel_tank"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22033,7 +22726,13 @@
     {
       "id": "museum_glacite_plated_chisel",
       "name": "Museum: Glacite-Plated Chisel",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_reinforced_chisel"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22055,7 +22754,19 @@
     {
       "id": "museum_jasper_drill_x",
       "name": "Museum: Jasper Drill X",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_topaz_drill_kgr_12"
+          },
+          {
+            "goal": "museum_gemstone_drill_lt_522"
+          },
+          {
+            "goal": "museum_ruby_drill_tx_15"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22088,7 +22799,19 @@
     {
       "id": "museum_perfectly_cut_fuel_tank",
       "name": "Museum: Perfectly-Cut Fuel Tank",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_gemstone_fuel_tank"
+          },
+          {
+            "goal": "museum_titanium_infused_fuel_tank"
+          },
+          {
+            "goal": "museum_mithril_infused_fuel_tank"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22099,7 +22822,22 @@
     {
       "id": "museum_amber_polished_drill_engine",
       "name": "Museum: Amber-Polished Drill Engine",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_sapphire_polished_drill_engine"
+          },
+          {
+            "goal": "museum_ruby_polished_drill_engine"
+          },
+          {
+            "goal": "museum_titanium_plated_drill_engine"
+          },
+          {
+            "goal": "museum_mithril_plated_drill_engine"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22110,7 +22848,16 @@
     {
       "id": "museum_titanium_drill_dr_x555",
       "name": "Museum: Titanium Drill DR-X555",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_drill_dr_x455"
+          },
+          {
+            "goal": "museum_titanium_drill_dr_x355"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22121,7 +22868,13 @@
     {
       "id": "museum_titanium_drill_dr_x455",
       "name": "Museum: Titanium Drill DR-X455",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_drill_dr_x355"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22132,7 +22885,16 @@
     {
       "id": "museum_perfect_chisel",
       "name": "Museum: Perfect Chisel",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_glacite_plated_chisel"
+          },
+          {
+            "goal": "museum_reinforced_chisel"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22143,7 +22905,22 @@
     {
       "id": "museum_will_o_wisp",
       "name": "Museum: Will-o'-wisp",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_glacite_lantern"
+          },
+          {
+            "goal": "museum_titanium_lantern"
+          },
+          {
+            "goal": "museum_mithril_lantern"
+          },
+          {
+            "goal": "museum_golemheart_lantern"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22165,7 +22942,19 @@
     {
       "id": "museum_titanium_drill_dr_x655",
       "name": "Museum: Titanium Drill DR-X655",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_drill_dr_x555"
+          },
+          {
+            "goal": "museum_titanium_drill_dr_x455"
+          },
+          {
+            "goal": "museum_titanium_drill_dr_x355"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22187,7 +22976,22 @@
     {
       "id": "museum_divans_drill",
       "name": "Museum: Divan's Drill",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_titanium_drill_dr_x655"
+          },
+          {
+            "goal": "museum_titanium_drill_dr_x555"
+          },
+          {
+            "goal": "museum_titanium_drill_dr_x455"
+          },
+          {
+            "goal": "museum_titanium_drill_dr_x355"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22474,6 +23278,9 @@
         "all": [
           {
             "goal": "collection_lily_pad_7"
+          },
+          {
+            "goal": "museum_challenging_rod"
           }
         ]
       },
@@ -22569,6 +23376,9 @@
         "all": [
           {
             "goal": "collection_lotus_4"
+          },
+          {
+            "goal": "museum_froggles"
           }
         ]
       },
@@ -22608,6 +23418,12 @@
         "all": [
           {
             "goal": "collection_lily_pad_9"
+          },
+          {
+            "goal": "museum_rod_of_champions"
+          },
+          {
+            "goal": "museum_challenging_rod"
           }
         ]
       },
@@ -22638,7 +23454,13 @@
     {
       "id": "museum_backwater_armor",
       "name": "Museum: Backwater Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_angler_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22776,6 +23598,12 @@
         "all": [
           {
             "goal": "collection_lotus_7"
+          },
+          {
+            "goal": "museum_silver_froggles"
+          },
+          {
+            "goal": "museum_froggles"
           }
         ]
       },
@@ -22833,7 +23661,19 @@
     {
       "id": "museum_rod_of_the_sea",
       "name": "Museum: Rod of the Sea",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_rod_of_legends"
+          },
+          {
+            "goal": "museum_rod_of_champions"
+          },
+          {
+            "goal": "museum_challenging_rod"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22877,7 +23717,13 @@
     {
       "id": "museum_finwave_set",
       "name": "Museum: Finwave Set",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_ichthyic_set"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22892,6 +23738,9 @@
         "all": [
           {
             "goal": "collection_magmafish_8"
+          },
+          {
+            "goal": "museum_magma_rod"
           }
         ]
       },
@@ -22905,7 +23754,13 @@
     {
       "id": "museum_nutcracker_armor",
       "name": "Museum: Nutcracker Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_snow_suit_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22920,6 +23775,9 @@
         "all": [
           {
             "goal": "collection_sea_lumies_8"
+          },
+          {
+            "goal": "museum_diver_armor"
           }
         ]
       },
@@ -22948,6 +23806,15 @@
         "all": [
           {
             "goal": "collection_lotus_11"
+          },
+          {
+            "goal": "museum_golden_froggles"
+          },
+          {
+            "goal": "museum_silver_froggles"
+          },
+          {
+            "goal": "museum_froggles"
           }
         ]
       },
@@ -22961,7 +23828,13 @@
     {
       "id": "museum_silver_hunter_armor",
       "name": "Museum: Silver Hunter Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_bronze_hunter_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22983,7 +23856,16 @@
     {
       "id": "museum_gillsplash_set",
       "name": "Museum: Gillsplash Set",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_finwave_set"
+          },
+          {
+            "goal": "museum_ichthyic_set"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22994,7 +23876,16 @@
     {
       "id": "museum_gold_hunter_armor",
       "name": "Museum: Gold Hunter Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_silver_hunter_armor"
+          },
+          {
+            "goal": "museum_bronze_hunter_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23020,6 +23911,12 @@
         "all": [
           {
             "goal": "collection_magmafish_12"
+          },
+          {
+            "goal": "museum_inferno_rod"
+          },
+          {
+            "goal": "museum_magma_rod"
           }
         ]
       },
@@ -23033,7 +23930,19 @@
     {
       "id": "museum_diamond_hunter_armor",
       "name": "Museum: Diamond Hunter Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_gold_hunter_armor"
+          },
+          {
+            "goal": "museum_silver_hunter_armor"
+          },
+          {
+            "goal": "museum_bronze_hunter_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23189,7 +24098,13 @@
     {
       "id": "museum_decent_axe",
       "name": "Museum: Decent Axe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_seriously_damaged_axe"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23204,6 +24119,9 @@
         "all": [
           {
             "goal": "collection_fig_log_3"
+          },
+          {
+            "goal": "museum_tiny_scaffolding"
           }
         ]
       },
@@ -23232,6 +24150,9 @@
         "all": [
           {
             "goal": "collection_jungle_log_7"
+          },
+          {
+            "goal": "museum_spruce_axe"
           }
         ]
       },
@@ -23271,6 +24192,12 @@
         "all": [
           {
             "goal": "collection_fig_log_5"
+          },
+          {
+            "goal": "museum_medium_scaffolding"
+          },
+          {
+            "goal": "museum_tiny_scaffolding"
           }
         ]
       },
@@ -23288,6 +24215,9 @@
         "all": [
           {
             "goal": "collection_fig_log_6"
+          },
+          {
+            "goal": "museum_fig_hew"
           }
         ]
       },
@@ -23322,6 +24252,9 @@
         "all": [
           {
             "goal": "collection_fig_log_8"
+          },
+          {
+            "goal": "museum_canopy_armor"
           }
         ]
       },
@@ -23339,6 +24272,12 @@
         "all": [
           {
             "goal": "collection_helix_log_6"
+          },
+          {
+            "goal": "museum_figstone_splitter"
+          },
+          {
+            "goal": "museum_fig_hew"
           }
         ]
       },
@@ -23380,7 +24319,13 @@
     {
       "id": "museum_torrhus_belt",
       "name": "Museum: Torrhus Belt",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_moonglade_belt"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23412,6 +24357,12 @@
         "all": [
           {
             "goal": "collection_helix_log_8"
+          },
+          {
+            "goal": "museum_fig_armor"
+          },
+          {
+            "goal": "museum_canopy_armor"
           }
         ]
       },
@@ -23519,7 +24470,13 @@
     {
       "id": "museum_super_cleaver",
       "name": "Museum: Super Cleaver",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_cleaver"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23541,7 +24498,13 @@
     {
       "id": "museum_mender_fedora",
       "name": "Museum: Mender Fedora",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mender_helmet"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23552,7 +24515,13 @@
     {
       "id": "museum_metal_chestplate",
       "name": "Museum: Metal Chestplate",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_stone_chestplate"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23563,7 +24532,16 @@
     {
       "id": "museum_hyper_cleaver",
       "name": "Museum: Hyper Cleaver",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_super_cleaver"
+          },
+          {
+            "goal": "museum_cleaver"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23574,7 +24552,13 @@
     {
       "id": "museum_super_undead_bow",
       "name": "Museum: Super Undead Bow",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_undead_bow"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23585,7 +24569,13 @@
     {
       "id": "museum_shadow_goggles",
       "name": "Museum: Shadow Goggles",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_dark_goggles"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23728,7 +24718,16 @@
     {
       "id": "museum_death_bow",
       "name": "Museum: Death Bow",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_super_undead_bow"
+          },
+          {
+            "goal": "museum_undead_bow"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23761,7 +24760,19 @@
     {
       "id": "museum_giant_cleaver",
       "name": "Museum: Giant Cleaver",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_hyper_cleaver"
+          },
+          {
+            "goal": "museum_super_cleaver"
+          },
+          {
+            "goal": "museum_cleaver"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23893,7 +24904,19 @@
     {
       "id": "museum_hyperion",
       "name": "Museum: Hyperion",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_valkyrie"
+          },
+          {
+            "goal": "museum_scylla"
+          },
+          {
+            "goal": "museum_astraea"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23904,7 +24927,16 @@
     {
       "id": "museum_valkyrie",
       "name": "Museum: Valkyrie",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_scylla"
+          },
+          {
+            "goal": "museum_astraea"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23915,7 +24947,13 @@
     {
       "id": "museum_scylla",
       "name": "Museum: Scylla",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_astraea"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24003,7 +25041,16 @@
     {
       "id": "museum_steel_chestplate",
       "name": "Museum: Steel Chestplate",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_metal_chestplate"
+          },
+          {
+            "goal": "museum_stone_chestplate"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24025,7 +25072,16 @@
     {
       "id": "museum_wither_goggles",
       "name": "Museum: Wither Goggles",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_shadow_goggles"
+          },
+          {
+            "goal": "museum_dark_goggles"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24047,7 +25103,16 @@
     {
       "id": "museum_mender_crown",
       "name": "Museum: Mender Crown",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mender_fedora"
+          },
+          {
+            "goal": "museum_mender_helmet"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24058,7 +25123,22 @@
     {
       "id": "museum_necrons_armor",
       "name": "Museum: Necron's Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_maxors_armor"
+          },
+          {
+            "goal": "museum_storms_armor"
+          },
+          {
+            "goal": "museum_goldors_armor"
+          },
+          {
+            "goal": "museum_wither_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24080,7 +25160,19 @@
     {
       "id": "museum_maxors_armor",
       "name": "Museum: Maxor's Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_storms_armor"
+          },
+          {
+            "goal": "museum_goldors_armor"
+          },
+          {
+            "goal": "museum_wither_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24091,7 +25183,16 @@
     {
       "id": "museum_storms_armor",
       "name": "Museum: Storm's Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_goldors_armor"
+          },
+          {
+            "goal": "museum_wither_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24102,7 +25203,13 @@
     {
       "id": "museum_goldors_armor",
       "name": "Museum: Goldor's Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_wither_armor"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24201,7 +25308,13 @@
     {
       "id": "museum_bone_reaver",
       "name": "Museum: Bone Reaver",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_spirit_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24234,7 +25347,16 @@
     {
       "id": "museum_felthorn_reaper",
       "name": "Museum: Felthorn Reaper",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_bone_reaver"
+          },
+          {
+            "goal": "museum_spirit_sword"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24256,7 +25378,13 @@
     {
       "id": "museum_bouquet_of_lies",
       "name": "Museum: Bouquet of Lies",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_flower_of_truth"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24392,6 +25520,9 @@
         "all": [
           {
             "goal": "collection_bonzo_6"
+          },
+          {
+            "goal": "museum_golden_bonzo_head"
           }
         ]
       },
@@ -24409,6 +25540,9 @@
         "all": [
           {
             "goal": "collection_thorn_6"
+          },
+          {
+            "goal": "museum_golden_thorn_head"
           }
         ]
       },
@@ -24426,6 +25560,9 @@
         "all": [
           {
             "goal": "collection_the_professor_6"
+          },
+          {
+            "goal": "museum_golden_professor_head"
           }
         ]
       },
@@ -24443,6 +25580,9 @@
         "all": [
           {
             "goal": "collection_sadan_7"
+          },
+          {
+            "goal": "museum_golden_sadan_head"
           }
         ]
       },
@@ -24460,6 +25600,9 @@
         "all": [
           {
             "goal": "collection_livid_7"
+          },
+          {
+            "goal": "museum_golden_livid_head"
           }
         ]
       },
@@ -24477,6 +25620,9 @@
         "all": [
           {
             "goal": "collection_necron_7"
+          },
+          {
+            "goal": "museum_golden_necron_head"
           }
         ]
       },
@@ -24494,6 +25640,9 @@
         "all": [
           {
             "goal": "collection_scarf_6"
+          },
+          {
+            "goal": "museum_golden_scarf_head"
           }
         ]
       },
@@ -24634,6 +25783,9 @@
         "all": [
           {
             "goal": "collection_vinesap_2"
+          },
+          {
+            "goal": "museum_abysmal_lasso"
           }
         ]
       },
@@ -24662,6 +25814,9 @@
         "all": [
           {
             "goal": "collection_vinesap_3"
+          },
+          {
+            "goal": "museum_worn_huntaxe_genesis"
           }
         ]
       },
@@ -24679,6 +25834,9 @@
         "all": [
           {
             "goal": "collection_tender_wood_3"
+          },
+          {
+            "goal": "museum_small_huntrap"
           }
         ]
       },
@@ -24696,6 +25854,9 @@
         "all": [
           {
             "goal": "collection_sea_lumies_5"
+          },
+          {
+            "goal": "museum_basic_fishing_net"
           }
         ]
       },
@@ -24713,6 +25874,12 @@
         "all": [
           {
             "goal": "collection_tender_wood_5"
+          },
+          {
+            "goal": "museum_medium_huntrap"
+          },
+          {
+            "goal": "museum_small_huntrap"
           }
         ]
       },
@@ -24730,6 +25897,12 @@
         "all": [
           {
             "goal": "collection_vinesap_4"
+          },
+          {
+            "goal": "museum_vinerip_lasso"
+          },
+          {
+            "goal": "museum_abysmal_lasso"
           }
         ]
       },
@@ -24743,7 +25916,13 @@
     {
       "id": "museum_medium_pocket_black_hole",
       "name": "Museum: Medium Pocket Black Hole",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_small_pocket_black_hole"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24758,6 +25937,12 @@
         "all": [
           {
             "goal": "collection_vinesap_5"
+          },
+          {
+            "goal": "museum_sharpened_huntaxe_dominus"
+          },
+          {
+            "goal": "museum_worn_huntaxe_genesis"
           }
         ]
       },
@@ -24786,6 +25971,15 @@
         "all": [
           {
             "goal": "collection_tender_wood_7"
+          },
+          {
+            "goal": "museum_large_huntrap"
+          },
+          {
+            "goal": "museum_medium_huntrap"
+          },
+          {
+            "goal": "museum_small_huntrap"
           }
         ]
       },
@@ -24814,6 +26008,18 @@
         "all": [
           {
             "goal": "collection_tender_wood_9"
+          },
+          {
+            "goal": "museum_greater_huntrap"
+          },
+          {
+            "goal": "museum_large_huntrap"
+          },
+          {
+            "goal": "museum_medium_huntrap"
+          },
+          {
+            "goal": "museum_small_huntrap"
           }
         ]
       },
@@ -24831,6 +26037,12 @@
         "all": [
           {
             "goal": "collection_ruby_veilshroom_8"
+          },
+          {
+            "goal": "museum_medium_pocket_black_hole"
+          },
+          {
+            "goal": "museum_small_pocket_black_hole"
           }
         ]
       },
@@ -24848,6 +26060,12 @@
         "all": [
           {
             "goal": "collection_sea_lumies_9"
+          },
+          {
+            "goal": "museum_medium_fishing_net"
+          },
+          {
+            "goal": "museum_basic_fishing_net"
           }
         ]
       },
@@ -24882,6 +26100,15 @@
         "all": [
           {
             "goal": "collection_vinesap_6"
+          },
+          {
+            "goal": "museum_entangler_lasso"
+          },
+          {
+            "goal": "museum_vinerip_lasso"
+          },
+          {
+            "goal": "museum_abysmal_lasso"
           }
         ]
       },
@@ -24895,7 +26122,19 @@
     {
       "id": "museum_gigantic_fishing_net",
       "name": "Museum: Gigantic Fishing Net",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_turbo_fishing_net"
+          },
+          {
+            "goal": "museum_medium_fishing_net"
+          },
+          {
+            "goal": "museum_basic_fishing_net"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24910,6 +26149,9 @@
         "all": [
           {
             "goal": "collection_vinesap_9"
+          },
+          {
+            "goal": "museum_savage_huntaxe_praedator"
           }
         ]
       },
@@ -30268,7 +31510,19 @@
         "skyblock": 10
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "museum_mastiff_armor"
+          },
+          {
+            "goal": "museum_armor_of_the_pack"
+          },
+          {
+            "goal": "museum_armor_of_growth"
+          }
+        ]
+      }
     },
     {
       "id": "museum_vengeful_monarch_necklace",
