@@ -17373,7 +17373,13 @@
     {
       "id": "museum_creeper_hat",
       "name": "Museum: Creeper Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gunpowder_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17491,7 +17497,13 @@
     {
       "id": "museum_spider_hat",
       "name": "Museum: Spider Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_spider_eye_5"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17585,7 +17597,13 @@
     {
       "id": "museum_blobfish_hat",
       "name": "Museum: Blobfish Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lily_pad_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17596,7 +17614,13 @@
     {
       "id": "museum_magmafish_hat",
       "name": "Museum: Magmafish Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_magmafish_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -17668,7 +17692,13 @@
     {
       "id": "museum_prismarine_bow",
       "name": "Museum: Prismarine Bow",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_prismarine_shard_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18014,7 +18044,13 @@
     {
       "id": "museum_golem_armor",
       "name": "Museum: Golem Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_iron_ingot_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18070,7 +18106,13 @@
     {
       "id": "museum_hardened_diamond_armor",
       "name": "Museum: Hardened Diamond Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_diamond_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18435,6 +18477,9 @@
         "all": [
           {
             "goal": "collection_iron_ingot_7"
+          },
+          {
+            "goal": "collection_iron_ingot_9"
           }
         ]
       },
@@ -18459,7 +18504,13 @@
     {
       "id": "museum_aspect_of_the_end",
       "name": "Museum: Aspect of the End",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ender_pearl_9"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -18546,6 +18597,9 @@
         "all": [
           {
             "goal": "collection_emerald_7"
+          },
+          {
+            "goal": "collection_emerald_9"
           }
         ]
       },
@@ -18661,6 +18715,9 @@
         "all": [
           {
             "goal": "museum_zombies_heart"
+          },
+          {
+            "goal": "collection_rotten_flesh_9"
           }
         ]
       },
@@ -18882,7 +18939,13 @@
     {
       "id": "museum_frozen_scythe",
       "name": "Museum: Frozen Scythe",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ice_11"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19003,7 +19066,13 @@
     {
       "id": "museum_sulphur_bow",
       "name": "Museum: Sulphur Bow",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sulphur_9"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -19487,7 +19556,13 @@
     {
       "id": "museum_blaze_armor",
       "name": "Museum: Blaze Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_blaze_rod_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20665,7 +20740,13 @@
     {
       "id": "museum_berserker_armor",
       "name": "Museum: Berserker Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_red_sand_8"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20921,7 +21002,13 @@
     {
       "id": "museum_farmhand_armor",
       "name": "Museum: Farmhand Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_wheat_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -20976,7 +21063,13 @@
     {
       "id": "museum_chicken_hat",
       "name": "Museum: Chicken Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_chicken_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21009,7 +21102,13 @@
     {
       "id": "museum_mushroom_armor",
       "name": "Museum: Mushroom Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_mushroom_3"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21024,6 +21123,9 @@
         "all": [
           {
             "goal": "collection_wheat_4"
+          },
+          {
+            "goal": "collection_wheat_7"
           }
         ]
       },
@@ -21241,7 +21343,13 @@
     {
       "id": "museum_sprout_armor",
       "name": "Museum: Sprout Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_carrot_9"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -21280,7 +21388,13 @@
     {
       "id": "museum_lantern_helmet",
       "name": "Museum: Lantern Helmet",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_pumpkin_9"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -22255,6 +22369,9 @@
         "all": [
           {
             "goal": "museum_miner_armor"
+          },
+          {
+            "goal": "collection_hard_stone_3"
           }
         ]
       },
@@ -22457,6 +22574,9 @@
         "all": [
           {
             "goal": "collection_hard_stone_3"
+          },
+          {
+            "goal": "collection_hard_stone_7"
           }
         ]
       },
@@ -23239,7 +23359,13 @@
     {
       "id": "museum_fish_hat",
       "name": "Museum: Fish Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_cod_3"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23250,7 +23376,13 @@
     {
       "id": "museum_squid_hat",
       "name": "Museum: Squid Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_ink_sac_3"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23261,7 +23393,13 @@
     {
       "id": "museum_salmon_hat",
       "name": "Museum: Salmon Hat",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_salmon_2"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -23424,6 +23562,9 @@
         "all": [
           {
             "goal": "collection_sponge_4"
+          },
+          {
+            "goal": "collection_sponge_8"
           }
         ]
       },
@@ -23476,7 +23617,13 @@
     {
       "id": "museum_salmon_armor",
       "name": "Museum: Salmon Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_raw_salmon_7"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -24286,7 +24433,13 @@
     {
       "id": "museum_leaflet_armor",
       "name": "Museum: Leaflet Armor",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_oak_log_3"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25134,7 +25287,13 @@
     {
       "id": "museum_spirit_boots",
       "name": "Museum: Spirit Boots",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_thorn_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25255,7 +25414,13 @@
     {
       "id": "museum_golden_sadan_head",
       "name": "Museum: Golden Sadan Head",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sadan_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25266,7 +25431,13 @@
     {
       "id": "museum_golden_necron_head",
       "name": "Museum: Golden Necron Head",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_necron_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25277,7 +25448,13 @@
     {
       "id": "museum_golden_livid_head",
       "name": "Museum: Golden Livid Head",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_livid_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25288,7 +25465,13 @@
     {
       "id": "museum_golden_bonzo_head",
       "name": "Museum: Golden Bonzo Head",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_bonzo_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25299,7 +25482,13 @@
     {
       "id": "museum_golden_thorn_head",
       "name": "Museum: Golden Thorn Head",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_thorn_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25310,7 +25499,13 @@
     {
       "id": "museum_golden_professor_head",
       "name": "Museum: Golden Professor Head",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_the_professor_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25321,7 +25516,13 @@
     {
       "id": "museum_golden_scarf_head",
       "name": "Museum: Golden Scarf Head",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_scarf_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25511,7 +25712,13 @@
     {
       "id": "museum_livid_dagger",
       "name": "Museum: Livid Dagger",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_livid_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25628,7 +25835,13 @@
     {
       "id": "museum_last_breath",
       "name": "Museum: Last Breath",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_livid_6"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -25670,7 +25883,13 @@
     {
       "id": "museum_spirit_shortbow",
       "name": "Museum: Spirit Shortbow",
-      "prerequisites": {},
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_thorn_4"
+          }
+        ]
+      },
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
@@ -26364,6 +26583,9 @@
           },
           {
             "goal": "collection_helix_log_6"
+          },
+          {
+            "goal": "collection_rotten_flesh_9"
           }
         ]
       },
