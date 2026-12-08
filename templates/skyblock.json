@@ -468,7 +468,18 @@
       "collection_wilted_berberis_1",
       "collection_wilted_berberis_2",
       "collection_wilted_berberis_3",
-      "collection_wilted_berberis_4"
+      "collection_wilted_berberis_4",
+      "collection_copper_1",
+      "collection_copper_2",
+      "collection_copper_3",
+      "collection_copper_4",
+      "collection_copper_5",
+      "collection_copper_6",
+      "collection_copper_7",
+      "collection_copper_8",
+      "collection_copper_9",
+      "collection_sand_8",
+      "collection_sand_9"
     ],
     "minions": [
       "minion_blaze_1",
@@ -616,11 +627,11 @@
       "minion_clay_5",
       "minion_clay_7",
       "minion_clay_11",
-      "minion_fishing_1",
-      "minion_fishing_5",
-      "minion_fishing_7",
-      "minion_fishing_9",
-      "minion_fishing_11",
+      "minion_raw_cod_1",
+      "minion_raw_cod_5",
+      "minion_raw_cod_7",
+      "minion_raw_cod_9",
+      "minion_raw_cod_11",
       "minion_lily_pad_1",
       "minion_lily_pad_2",
       "minion_lily_pad_3",
@@ -776,7 +787,32 @@
       "minion_spruce_1",
       "minion_spruce_5",
       "minion_spruce_7",
-      "minion_spruce_11"
+      "minion_spruce_11",
+      "minion_sponge_1",
+      "minion_sponge_5",
+      "minion_sponge_7",
+      "minion_sponge_9",
+      "minion_sponge_11",
+      "minion_pufferfish_1",
+      "minion_pufferfish_5",
+      "minion_pufferfish_7",
+      "minion_pufferfish_9",
+      "minion_pufferfish_11",
+      "minion_squid_1",
+      "minion_squid_5",
+      "minion_squid_7",
+      "minion_squid_9",
+      "minion_squid_11",
+      "minion_raw_salmon_1",
+      "minion_raw_salmon_5",
+      "minion_raw_salmon_7",
+      "minion_raw_salmon_9",
+      "minion_raw_salmon_11",
+      "minion_tropical_fish_1",
+      "minion_tropical_fish_5",
+      "minion_tropical_fish_7",
+      "minion_tropical_fish_9",
+      "minion_tropical_fish_11"
     ],
     "core": [
       "museum_progression",
@@ -877,7 +913,8 @@
       "slayer_kuudra_5",
       "slayer_arachne_1",
       "slayer_arachne_2",
-      "mob_types"
+      "mob_types",
+      "slayer_sven_5"
     ],
     "skill_related": [
       "hotm_1",
@@ -911,11 +948,6 @@
       "potm_9",
       "potm_10",
       "fossil_research",
-      "rock_milestone_1",
-      "rock_milestone_2",
-      "rock_milestone_3",
-      "rock_milestone_4",
-      "rock_milestone_5",
       "corpse_milestone_1",
       "corpse_milestone_2",
       "corpse_milestone_3",
@@ -938,11 +970,6 @@
       "sowdust",
       "trophy_fish",
       "trophy_frogs",
-      "dolphin_milestone_1",
-      "dolphin_milestone_2",
-      "dolphin_milestone_3",
-      "dolphin_milestone_4",
-      "dolphin_milestone_5",
       "hotf_1",
       "hotf_2",
       "hotf_3",
@@ -989,7 +1016,21 @@
       "starlyn_sisters_levels",
       "beacon_tiers",
       "fish_family",
-      "carrolyns_crops"
+      "carrolyns_crops",
+      "accessory_autostep_talisman",
+      "accessory_pocket_lightning_rod_1",
+      "accessory_pocket_lightning_rod_2",
+      "accessory_pocket_lightning_rod_3",
+      "accessory_pocket_lightning_rod_4",
+      "accessory_haste_talisman",
+      "accessory_experience_ring",
+      "accessory_emerald_talisman",
+      "accessory_spiked_talisman",
+      "accessory_spiked_ring",
+      "accessory_fish_affinity_ring",
+      "accessory_fish_affinity_artifact",
+      "accessory_fish_affinity_relic",
+      "accessory_fish_affinity_heirloom"
     ],
     "story": [
       "rift_guide",
@@ -1032,7 +1073,7 @@
       "museum_undead_sword",
       "museum_spider_sword",
       "museum_zombie_hat",
-      "museum_pufferfish_hat",
+      "museum_pufferfish_mask",
       "museum_cow_hat",
       "museum_spider_hat",
       "museum_aspect_of_the_jerry",
@@ -1207,7 +1248,7 @@
       "museum_destruction_cloak",
       "museum_mosquito_shortbow",
       "museum_reaper_scythe",
-      "museum_pigman_sword",
+      "museum_piglin_sword",
       "museum_perfect_armor_tier_xii",
       "museum_final_destination_armor",
       "museum_deific_spade",
@@ -1376,10 +1417,10 @@
       "museum_golem_hat",
       "museum_promising_shovel",
       "museum_zombie_pickaxe",
-      "museum_rookie_pickaxe",
+      "museum_golemheart_ripper",
       "museum_rusty_titanium_pickaxe",
       "museum_fractured_mithril_pickaxe",
-      "museum_lapis_pickaxe",
+      "museum_golemheart_extractor",
       "museum_bandaged_mithril_pickaxe",
       "museum_mithril_pickaxe",
       "museum_promising_pickaxe",
@@ -1659,7 +1700,19 @@
       "museum_savage_huntaxe_praedator",
       "museum_everstretch_lasso",
       "museum_gigantic_fishing_net",
-      "museum_prime_huntaxe_nex_titanum"
+      "museum_prime_huntaxe_nex_titanum",
+      "museum_golemheart_lantern",
+      "museum_speckled_equipment",
+      "museum_anomaly_detector",
+      "museum_prospector_armor",
+      "museum_cod_sinker",
+      "museum_uncommon_hook",
+      "museum_rare_hook",
+      "museum_epic_hook",
+      "museum_wolf_repellent",
+      "museum_blood_injector",
+      "museum_wolfhound_armor",
+      "museum_vengeful_monarch_necklace"
     ]
   },
   "goals": [
@@ -11504,15 +11557,15 @@
       "xp": {
         "skyblock": 1
       },
-      "id": "minion_fishing_1",
-      "name": "Fishing Minion I",
+      "id": "minion_raw_cod_1",
+      "name": "Raw Cod Minion I",
       "difficulty": 2
     },
     {
       "prerequisites": {
         "all": [
           {
-            "goal": "minion_fishing_1"
+            "goal": "minion_raw_cod_1"
           }
         ]
       },
@@ -11521,15 +11574,15 @@
       "xp": {
         "skyblock": 1
       },
-      "id": "minion_fishing_5",
-      "name": "Fishing Minion V",
+      "id": "minion_raw_cod_5",
+      "name": "Raw Cod Minion V",
       "difficulty": 3
     },
     {
       "prerequisites": {
         "all": [
           {
-            "goal": "minion_fishing_5"
+            "goal": "minion_raw_cod_5"
           }
         ]
       },
@@ -11538,15 +11591,15 @@
       "xp": {
         "skyblock": 2
       },
-      "id": "minion_fishing_7",
-      "name": "Fishing Minion VII",
+      "id": "minion_raw_cod_7",
+      "name": "Raw Cod Minion VII",
       "difficulty": 4
     },
     {
       "prerequisites": {
         "all": [
           {
-            "goal": "minion_fishing_7"
+            "goal": "minion_raw_cod_7"
           },
           {
             "goal": "collection_raw_cod_9"
@@ -11558,15 +11611,15 @@
       "xp": {
         "skyblock": 4
       },
-      "id": "minion_fishing_9",
-      "name": "Fishing Minion IX",
+      "id": "minion_raw_cod_9",
+      "name": "Raw Cod Minion IX",
       "difficulty": 5
     },
     {
       "prerequisites": {
         "all": [
           {
-            "goal": "minion_fishing_9"
+            "goal": "minion_raw_cod_9"
           },
           {
             "goal": "collection_raw_cod_11"
@@ -11578,8 +11631,8 @@
       "xp": {
         "skyblock": 12
       },
-      "id": "minion_fishing_11",
-      "name": "Fishing Minion XI",
+      "id": "minion_raw_cod_11",
+      "name": "Raw Cod Minion XI",
       "difficulty": 6
     },
     {
@@ -16057,85 +16110,6 @@
       "imageURL": "",
       "multiplicity": 1,
       "xp": {
-        "skyblock": 20
-      },
-      "id": "rock_milestone_1",
-      "name": "Rock Milestone COMMON",
-      "difficulty": 3
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "rock_milestone_1"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "rock_milestone_2",
-      "name": "Rock Milestone UNCOMMON",
-      "difficulty": 3
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "rock_milestone_2"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "rock_milestone_3",
-      "name": "Rock Milestone RARE",
-      "difficulty": 3
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "rock_milestone_3"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "rock_milestone_4",
-      "name": "Rock Milestone EPIC",
-      "difficulty": 3
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "rock_milestone_4"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "rock_milestone_5",
-      "name": "Rock Milestone LEGENDARY",
-      "difficulty": 3
-    },
-    {
-      "prerequisites": {},
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
         "skyblock": 10
       },
       "id": "corpse_milestone_1",
@@ -16407,85 +16381,6 @@
       },
       "id": "trophy_frogs",
       "name": "Trophy Frogs",
-      "difficulty": 4
-    },
-    {
-      "prerequisites": {},
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "dolphin_milestone_1",
-      "name": "Dolphin Milestone COMMON",
-      "difficulty": 4
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "dolphin_milestone_1"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "dolphin_milestone_2",
-      "name": "Dolphin Milestone UNCOMMON",
-      "difficulty": 4
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "dolphin_milestone_2"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "dolphin_milestone_3",
-      "name": "Dolphin Milestone RARE",
-      "difficulty": 4
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "dolphin_milestone_3"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "dolphin_milestone_4",
-      "name": "Dolphin Milestone EPIC",
-      "difficulty": 4
-    },
-    {
-      "prerequisites": {
-        "all": [
-          {
-            "goal": "dolphin_milestone_4"
-          }
-        ]
-      },
-      "imageURL": "",
-      "multiplicity": 1,
-      "xp": {
-        "skyblock": 20
-      },
-      "id": "dolphin_milestone_5",
-      "name": "Dolphin Milestone LEGENDARY",
       "difficulty": 4
     },
     {
@@ -17548,8 +17443,8 @@
       "difficulty": 2
     },
     {
-      "id": "museum_pufferfish_hat",
-      "name": "Museum: Pufferfish Hat",
+      "id": "museum_pufferfish_mask",
+      "name": "Museum: Pufferfish Mask",
       "prerequisites": {},
       "imageURL": "",
       "multiplicity": 1,
@@ -18059,7 +17954,7 @@
       "xp": {
         "skyblock": 3
       },
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": "museum_armor_of_growth",
@@ -19581,8 +19476,8 @@
       "difficulty": 5
     },
     {
-      "id": "museum_pigman_sword",
-      "name": "Museum: Pigman Sword",
+      "id": "museum_piglin_sword",
+      "name": "Museum: Piglin Sword",
       "prerequisites": {
         "all": [
           {
@@ -21530,8 +21425,8 @@
       "difficulty": 1
     },
     {
-      "id": "museum_rookie_pickaxe",
-      "name": "Museum: Rookie Pickaxe",
+      "id": "museum_golemheart_ripper",
+      "name": "Museum: Golemheart Ripper",
       "prerequisites": {},
       "imageURL": "",
       "multiplicity": 1,
@@ -21563,8 +21458,8 @@
       "difficulty": 4
     },
     {
-      "id": "museum_lapis_pickaxe",
-      "name": "Museum: Lapis Pickaxe",
+      "id": "museum_golemheart_extractor",
+      "name": "Museum: Golemheart Extractor",
       "prerequisites": {
         "all": [
           {
@@ -29724,6 +29619,822 @@
       },
       "multiplicity": 1,
       "prerequisites": {}
+    },
+    {
+      "id": "collection_copper_1",
+      "name": "Copper Ingot Collection I",
+      "difficulty": 1,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "collection_copper_2",
+      "name": "Copper Ingot Collection II",
+      "difficulty": 1,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_copper_3",
+      "name": "Copper Ingot Collection III",
+      "difficulty": 1,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_copper_4",
+      "name": "Copper Ingot Collection IV",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_copper_5",
+      "name": "Copper Ingot Collection V",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_copper_6",
+      "name": "Copper Ingot Collection VI",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_copper_7",
+      "name": "Copper Ingot Collection VII",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_copper_8",
+      "name": "Copper Ingot Collection VIII",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_copper_9",
+      "name": "Copper Ingot Collection IX",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_sand_8",
+      "name": "Sand Collection VIII",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sand_7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "collection_sand_9",
+      "name": "Sand Collection IX",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sand_8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_sponge_1",
+      "name": "Sponge Minion I",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "minion_sponge_5",
+      "name": "Sponge Minion V",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_sponge_1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_sponge_7",
+      "name": "Sponge Minion VII",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_sponge_5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_sponge_9",
+      "name": "Sponge Minion IX",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_sponge_7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_sponge_11",
+      "name": "Sponge Minion XI",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 12
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_sponge_9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_pufferfish_1",
+      "name": "Pufferfish Minion I",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "minion_pufferfish_5",
+      "name": "Pufferfish Minion V",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_pufferfish_1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_pufferfish_7",
+      "name": "Pufferfish Minion VII",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_pufferfish_5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_pufferfish_9",
+      "name": "Pufferfish Minion IX",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_pufferfish_7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_pufferfish_11",
+      "name": "Pufferfish Minion XI",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 12
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_pufferfish_9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_squid_1",
+      "name": "Squid Minion I",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "minion_squid_5",
+      "name": "Squid Minion V",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_squid_1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_squid_7",
+      "name": "Squid Minion VII",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_squid_5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_squid_9",
+      "name": "Squid Minion IX",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_squid_7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_squid_11",
+      "name": "Squid Minion XI",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 12
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_squid_9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_raw_salmon_1",
+      "name": "Raw Salmon Minion I",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "minion_raw_salmon_5",
+      "name": "Raw Salmon Minion V",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_raw_salmon_1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_raw_salmon_7",
+      "name": "Raw Salmon Minion VII",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_raw_salmon_5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_raw_salmon_9",
+      "name": "Raw Salmon Minion IX",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_raw_salmon_7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_raw_salmon_11",
+      "name": "Raw Salmon Minion XI",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 12
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_raw_salmon_9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_tropical_fish_1",
+      "name": "Tropical Fish Minion I",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "minion_tropical_fish_5",
+      "name": "Tropical Fish Minion V",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_tropical_fish_1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_tropical_fish_7",
+      "name": "Tropical Fish Minion VII",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_tropical_fish_5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_tropical_fish_9",
+      "name": "Tropical Fish Minion IX",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 4
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_tropical_fish_7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "minion_tropical_fish_11",
+      "name": "Tropical Fish Minion XI",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 12
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "minion_tropical_fish_9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "museum_golemheart_lantern",
+      "name": "Museum: Golemheart Lantern",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_speckled_equipment",
+      "name": "Museum: Speckled Equipment",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_anomaly_detector",
+      "name": "Museum: Anomaly Detector",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_prospector_armor",
+      "name": "Museum: Prospector Armor",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 3
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_cod_sinker",
+      "name": "Museum: Cod Sinker",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_uncommon_hook",
+      "name": "Museum: Uncommon Hook",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 2
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_rare_hook",
+      "name": "Museum: Rare Hook",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 3
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_epic_hook",
+      "name": "Museum: Epic Hook",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 5
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_wolf_repellent",
+      "name": "Museum: Wolf Repellent",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 6
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_blood_injector",
+      "name": "Museum: Blood Injector",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 6
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_wolfhound_armor",
+      "name": "Museum: Wolfhound Armor",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 10
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "museum_vengeful_monarch_necklace",
+      "name": "Museum: Vengeful Monarch Necklace",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 12
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_autostep_talisman",
+      "name": "Obtain Autostep Talisman",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_pocket_lightning_rod_1",
+      "name": "Obtain Pocket Lightning Rod",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_pocket_lightning_rod_2",
+      "name": "Obtain Pocket Lightning Rod II",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_pocket_lightning_rod_3",
+      "name": "Obtain Pocket Lightning Rod III",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_pocket_lightning_rod_4",
+      "name": "Obtain Pocket Lightning Rod IV",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_haste_talisman",
+      "name": "Obtain Haste Talisman",
+      "difficulty": 2,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_experience_ring",
+      "name": "Obtain Experience Ring",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_emerald_talisman",
+      "name": "Obtain Emerald Talisman",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_spiked_talisman",
+      "name": "Obtain Spiked Talisman",
+      "difficulty": 3,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_spiked_ring",
+      "name": "Obtain Spiked Ring",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_fish_affinity_ring",
+      "name": "Obtain Fish Affinity Ring",
+      "difficulty": 4,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_fish_affinity_artifact",
+      "name": "Obtain Fish Affinity Artifact",
+      "difficulty": 5,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_fish_affinity_relic",
+      "name": "Obtain Fish Affinity Relic",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "accessory_fish_affinity_heirloom",
+      "name": "Obtain Fish Affinity Heirloom",
+      "difficulty": 7,
+      "xp": {
+        "skyblock": 1
+      },
+      "multiplicity": 1,
+      "prerequisites": {}
+    },
+    {
+      "id": "slayer_sven_5",
+      "name": "Defeat Sven Packmaster Tier V",
+      "difficulty": 6,
+      "xp": {
+        "skyblock": 100
+      },
+      "multiplicity": 1,
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "slayer_sven_4"
+          }
+        ]
+      }
     }
   ]
 }
