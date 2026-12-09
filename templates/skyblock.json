@@ -26717,6 +26717,9 @@
         "all": [
           {
             "goal": "collection_wheat_4"
+          },
+          {
+            "goal": "collection_wheat_7"
           }
         ]
       }
@@ -26769,7 +26772,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_nether_wart_3"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_vaccine_talisman",
@@ -26855,7 +26864,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_emerald_3"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_magnetic_talisman",
@@ -26959,7 +26974,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_feather_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_king_talisman",
@@ -27121,7 +27142,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lily_pad_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_anitas_talisman",
@@ -27171,6 +27198,9 @@
         "all": [
           {
             "goal": "accessory_vaccine_talisman"
+          },
+          {
+            "goal": "collection_potato_3"
           }
         ]
       }
@@ -27518,7 +27548,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_sponge_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_ring_of_power",
@@ -27547,7 +27583,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_gemstone_6"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_speed_artifact",
@@ -27586,7 +27628,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_redstone_dust_9"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_jungle_amulet",
@@ -27610,6 +27658,9 @@
         "all": [
           {
             "goal": "accessory_experience_ring"
+          },
+          {
+            "goal": "collection_lapis_lazuli_6"
           }
         ]
       }
@@ -27626,6 +27677,9 @@
         "all": [
           {
             "goal": "collection_cobblestone_4"
+          },
+          {
+            "goal": "collection_iron_ingot_9"
           }
         ]
       }
@@ -27991,6 +28045,9 @@
           },
           {
             "goal": "accessory_healing_talisman"
+          },
+          {
+            "goal": "collection_lily_pad_9"
           }
         ]
       }
@@ -28010,6 +28067,9 @@
           },
           {
             "goal": "accessory_sea_creature_talisman"
+          },
+          {
+            "goal": "collection_sponge_8"
           }
         ]
       }
@@ -28042,7 +28102,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_pumpkin_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_fire_talisman",
@@ -28052,7 +28118,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_blaze_rod_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_lava_talisman",
@@ -28062,7 +28134,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_magma_cream_8"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_night_crystal",
@@ -28072,7 +28150,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_nether_quartz_9"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_day_crystal",
@@ -28082,7 +28166,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_nether_quartz_9"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_odgers_silver_tooth",
@@ -28294,6 +28384,9 @@
         "all": [
           {
             "goal": "accessory_personal_compactor_4000"
+          },
+          {
+            "goal": "collection_redstone_dust_9"
           }
         ]
       }
@@ -28310,6 +28403,9 @@
         "all": [
           {
             "goal": "accessory_personal_compactor_5000"
+          },
+          {
+            "goal": "collection_redstone_dust_9"
           }
         ]
       }
@@ -28326,6 +28422,9 @@
         "all": [
           {
             "goal": "accessory_personal_compactor_6000"
+          },
+          {
+            "goal": "collection_redstone_dust_9"
           }
         ]
       }
@@ -28342,6 +28441,9 @@
         "all": [
           {
             "goal": "accessory_personal_deletor_5000"
+          },
+          {
+            "goal": "collection_iron_ingot_9"
           }
         ]
       }
@@ -28361,6 +28463,9 @@
           },
           {
             "goal": "accessory_personal_deletor_6000"
+          },
+          {
+            "goal": "collection_iron_ingot_9"
           }
         ]
       }
@@ -28475,6 +28580,9 @@
         "all": [
           {
             "goal": "accessory_ring_of_power"
+          },
+          {
+            "goal": "collection_gemstone_11"
           }
         ]
       }
@@ -28516,6 +28624,9 @@
           },
           {
             "goal": "accessory_spiked_ring"
+          },
+          {
+            "goal": "collection_pufferfish_10"
           }
         ]
       }
@@ -33813,7 +33924,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_4"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_pocket_lightning_rod_1",
@@ -33823,7 +33940,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_copper_6"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_pocket_lightning_rod_2",
@@ -33879,7 +34002,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_lapis_lazuli_6"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_emerald_talisman",
@@ -33905,7 +34034,13 @@
         "skyblock": 1
       },
       "multiplicity": 1,
-      "prerequisites": {}
+      "prerequisites": {
+        "all": [
+          {
+            "goal": "collection_pufferfish_5"
+          }
+        ]
+      }
     },
     {
       "id": "accessory_spiked_ring",
@@ -33919,6 +34054,9 @@
         "all": [
           {
             "goal": "accessory_spiked_talisman"
+          },
+          {
+            "goal": "collection_pufferfish_7"
           }
         ]
       }
